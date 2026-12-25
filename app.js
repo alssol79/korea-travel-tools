@@ -41,7 +41,7 @@
   /* ------------------------------------------------------------------ */
 
   var tabs = $$('[role="tab"]');
-  var PANEL_ID = { 'transit': 'panel-transit', 'tax-refund': 'panel-tax' };
+  var PANEL_ID = { 'transit': 'transit', 'tax-refund': 'tax-refund' };
   var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function tabFromHash() {
@@ -108,7 +108,7 @@
   });
 
   var startTab = tabFromHash();
-  if (startTab) activateTab(startTab, { updateHash: false });
+  if (startTab) activateTab(startTab, { updateHash: false, scroll: true });
 
   /* ------------------------------------------------------------------ */
   /* Transit card calculator                                             */
