@@ -5,16 +5,18 @@
 
 .taxi-hero {
   padding: 46px 0 18px;
+  text-align: center;
 }
 
 .taxi-hero h1 {
-  margin: 0 0 12px;
+  margin: 0 auto 12px;
   font-family: var(--font-display);
   font-size: clamp(2.05rem, 4.8vw, 3.1rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.12;
   max-width: 16em;
+  text-wrap: balance;
 }
 
 .taxi-hero h1 em {
@@ -235,7 +237,7 @@
 
 .dc-name {
   margin: 8px 0 0;
-  font-size: clamp(38px, 6.2vw, 72px);
+  font-size: clamp(30px, 4.4vw, 54px);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -0.02em;
