@@ -387,7 +387,7 @@
         : fmtWon(-c.savings) + " short per day";
       html += '<tr' + (pays && c.days === bestDays ? ' class="is-best"' : "") + ">" +
         "<td><strong>" + c.days + "-day select pass</strong></td>" +
-        '<td class="num">' + fmtWon(c.price) + "</td>" +
+        '<td class="num" data-per="' + fmtWon(c.perDay) + ' / day">' + fmtWon(c.price) + "</td>" +
         '<td class="num">' + fmtWon(c.perDay) + "</td>" +
         '<td class="num">' + note + "</td>" +
         "<td>" + verdict + "</td>" +
