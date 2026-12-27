@@ -242,15 +242,32 @@
   border-collapse: collapse;
   font-size: 0.8rem;
   font-variant-numeric: tabular-nums;
-  min-width: 440px;
+  min-width: 400px;
 }
 
 .pass-table th,
 .pass-table td {
-  padding: 9px 12px;
+  padding: 9px 9px;
   text-align: left;
   border-bottom: 1px solid #f0ebe1;
   white-space: nowrap;
+}
+
+.pass-table th:nth-child(4),
+.pass-table td:nth-child(4),
+.pass-table th:nth-child(5),
+.pass-table td:nth-child(5) {
+  white-space: normal;
+}
+
+.pass-table th:first-child,
+.pass-table td:first-child {
+  padding-left: 2px;
+}
+
+.pass-table th:last-child,
+.pass-table td:last-child {
+  padding-right: 2px;
 }
 
 .pass-table thead th {
