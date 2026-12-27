@@ -1,0 +1,443 @@
+/* Korea Travel Tools — KTX Route Fare & Travel Time Calculator
+   Page-specific styles layered on styles.css */
+
+/* ---------- Hero ---------- */
+
+.ktx-hero {
+  padding: 46px 0 18px;
+  text-align: center;
+}
+
+.ktx-hero h1 {
+  margin: 0 auto 12px;
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 4.8vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  max-width: 16em;
+  text-wrap: balance;
+}
+
+.ktx-hero h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.ktx-hero .hero-lead {
+  max-width: 44em;
+}
+
+/* ---------- Workspace ---------- */
+
+.ktx-workspace {
+  padding: 8px 0 10px;
+}
+
+.ktx-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 22px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .ktx-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ktx-grid .inputs-card {
+    position: static;
+  }
+}
+
+/* ---------- Route picker ---------- */
+
+.route-picker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: end;
+}
+
+.mini-label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.swap-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  background: #fff;
+  color: var(--accent);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.swap-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.swap-btn:active {
+  transform: rotate(180deg);
+}
+
+.quick-routes {
+  margin-top: 4px;
+}
+
+/* ---------- Result hero ---------- */
+
+.ktx-hero-result .result-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+.result-route .arr {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.result-route .kr {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.fare-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin-top: 4px;
+}
+
+.fare-big {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.fare-per {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 600;
+}
+
+.result-stats.four {
+  gap: 10px 22px;
+}
+
+/* ---------- Alternative station card ---------- */
+
+.option.alt-option {
+  padding: 15px 18px 14px;
+}
+
+.alt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.alt-head h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.alt-body {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.alt-body strong {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.alt-actions {
+  margin-top: 9px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.alt-btn {
+  border: 1px solid var(--line-2);
+  background: #fff;
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 36px;
+}
+
+.alt-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ---------- Breakdown card ---------- */
+
+.option .option-total strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.ktx-note-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.ktx-note-list li {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.ktx-note-list li::before {
+  content: "";
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  margin-top: 0.5em;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.55;
+}
+
+/* ---------- Pass comparison ---------- */
+
+.pass-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 440px;
+}
+
+.pass-table th,
+.pass-table td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0ebe1;
+  white-space: nowrap;
+}
+
+.pass-table thead th {
+  background: #f8f4ec;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.pass-table td.num,
+.pass-table th.num {
+  text-align: right;
+}
+
+.pass-table tr.is-best td {
+  background: var(--accent-soft);
+}
+
+.pass-verdict {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.pass-verdict.yes {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.pass-verdict.no {
+  background: #f1ece2;
+  color: var(--muted);
+}
+
+/* ---------- Refund calculator ---------- */
+
+.refund-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: end;
+}
+
+@media (max-width: 560px) {
+  .refund-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.refund-out {
+  margin-top: 12px;
+}
+
+.refund-out .status-box strong {
+  font-size: 0.95rem;
+}
+
+.fee-rows {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--ink-2);
+}
+
+.fee-rows li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.fee-rows li:last-child {
+  border-bottom: 0;
+}
+
+.fee-rows li strong {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.fee-rows li.is-current {
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+/* ---------- Stations strip ---------- */
+
+.station-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+
+@media (max-width: 860px) {
+  .station-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .station-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.station-tile {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 15px;
+  box-shadow: var(--shadow-soft);
+  min-width: 0;
+}
+
+.station-tile h3 {
+  margin: 0 0 2px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.station-tile .st-lines {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.station-tile p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+/* ---------- Checklist ---------- */
+
+.check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.check-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  box-shadow: var(--shadow-soft);
+}
+
+.check-list li .num {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+}
+
+.check-list li strong {
+  color: var(--ink);
+}
