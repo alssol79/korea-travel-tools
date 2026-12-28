@@ -558,3 +558,13 @@
 .check-list li strong {
   color: var(--ink);
 }
+
+
+/* mobile header: keep the brand name clear of the guide CTA at ~390px */
+@media (max-width: 520px) {
+  .site-header .header-inner { gap: 8px; }
+  .site-header .brand-name { font-size: 0.82rem; }
+  .site-header .site-nav { gap: 2px; }
+  .site-header .site-nav a { padding: 6px 8px; font-size: 0.76rem; }
+  .site-header .site-nav a.nav-cta { padding: 6px 8px; font-size: 0.72rem; }
+}
