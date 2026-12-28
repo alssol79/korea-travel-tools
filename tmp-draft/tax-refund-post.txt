@@ -1,0 +1,326 @@
+<p class="kin-updated">Last updated: December 28, 2026 · Instant-refund limits, store counts and excluded items checked against VisitKorea, Korea's 2026 decree (Presidential Decree 35947), Olive Young and convenience-store guides</p>
+
+<p>You're at an Olive Young in Myeongdong with a basket of sheet masks, or at a GS25 at midnight holding banana milk and coffee candy. The cashier asks for your passport — and suddenly a few thousand won comes off the bill. Or you pay, walk out, and only realise at the airport that you never asked.</p>
+
+<p>Korea's <strong>instant tax refund</strong> (즉시환급) is the easiest tax back in Asia: no forms, no airport queue. The tax is simply taken off the price at the till. It works at most Olive Young branches and at about 2,000 convenience stores across the country — but only if you hit three numbers and bring the right thing.</p>
+
+<p>Here's how it works in December 2026: the three numbers, which stores actually do it, what never qualifies, how coupons stack, and what to do if you missed it.</p>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDXuq7rsM0W3Jdv8eRreNyNSNxaPjeM0l2G67_2GI5czlNpXLUzdN7lmA4mnmEuJrwmFkMctQZLsTQNHsxlul7BjlTlTVZSkm_ZWLlxZnMatVYApkKJfHUQGMDPamtB24OORP8_n3sKreRXEmRwiAuzabd_KTF9jcSn_BIpLsFazghzkQJ1GnqO4xwYpw/s1344/tax-refund-olive-young-cover.png" alt="A traveler holds out an open passport at the checkout of a Korean beauty store while a cashier in a green apron scans it" width="1344" height="756" />
+<figcaption>At participating branches, the cashier scans your physical passport before you pay — and the VAT comes off the total.</figcaption>
+</figure>
+
+<div class="kin-tldr">
+<p class="kin-tldr-title">TL;DR — Quick Answer</p>
+<ul>
+<li><strong>Spend ₩15,000 or more on one receipt</strong> (after coupons), hand over your <strong>physical passport before paying</strong>, and the tax comes off at the till — about <strong>5–8%</strong>, roughly ₩7,000 on ₩100,000.</li>
+<li><strong>Limits: under ₩1,000,000 per purchase and ₩5,000,000 per trip</strong> in instant refunds (Presidential Decree 35947, in force 2 January 2026). Exactly ₩1,000,000 does not qualify.</li>
+<li><strong>Not every branch does it.</strong> Look for the Tax Free / “Immediate Tax Refund” sticker: most Olive Young branches, and participating CU, GS25 and 7-Eleven stores (~2,000, mostly tourist areas). Cigarettes, soju and beer, plain milk, fruit, vegetables, sanitary pads and ready-made food don't count.</li>
+</ul>
+</div>
+
+<nav class="kin-toc" aria-label="Table of contents">
+<p class="kin-toc-title">Table of Contents</p>
+<ol>
+<li><a href="#answer">The 10-second answer</a></li>
+<li><a href="#numbers">The three numbers that decide everything</a></li>
+<li><a href="#oliveyoung">Olive Young: what happens at the counter</a></li>
+<li><a href="#convenience">Convenience stores: CU, GS25, 7-Eleven</a></li>
+<li><a href="#howmuch">How much do you actually get back?</a></li>
+<li><a href="#excluded">What never qualifies</a></li>
+<li><a href="#coupons">Coupons, sales and Olive Young deals: do they stack?</a></li>
+<li><a href="#saythis">At the counter: the exact Korean sentence to say</a></li>
+<li><a href="#backup">No passport, or a receipt over ₩1,000,000?</a></li>
+<li><a href="#airport">At Incheon Airport: kiosk, customs and the ₩75,000 myth</a></li>
+<li><a href="#threemonths">What happens if the goods don't leave Korea</a></li>
+<li><a href="#mistakes">Common mistakes, fixed</a></li>
+<li><a href="#checklist">Quick checklist before you pay</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<h2 id="answer">1. The 10-second answer</h2>
+
+<p>Korea has two tax-refund systems. <strong>Duty-free shops</strong> never charge the tax in the first place. <strong>Tax refund shops</strong> charge the normal Korean price (VAT included) and give it back — either immediately at the till, or later at the airport or a city desk.</p>
+
+<p>The <strong>instant refund</strong> is the till version. You show your passport, the shop checks that you qualify, and you pay the price with the tax already deducted. Nothing is left to claim when you fly home.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Question visitors ask</th><th>Answer (December 2026)</th></tr></thead>
+<tbody>
+<tr><td>Minimum spend?</td><td><strong>₩15,000</strong> on one receipt, VAT included</td></tr>
+<tr><td>Maximum per purchase?</td><td><strong>Under ₩1,000,000</strong> (exactly ₩1,000,000 doesn't qualify)</td></tr>
+<tr><td>Maximum per trip?</td><td><strong>₩5,000,000</strong> in instant refunds since you entered Korea</td></tr>
+<tr><td>What do I need?</td><td><strong>Your original physical passport</strong> — not a phone photo, copy or ARC card</td></tr>
+<tr><td>How much comes back?</td><td>About <strong>5–8%</strong> of the receipt, after the refund operator's fee</td></tr>
+<tr><td>Do I need a Korean phone number or account?</td><td><strong>No</strong></td></tr>
+<tr><td>Who qualifies?</td><td>Foreign visitors staying under 6 months with no Korean income; overseas Koreans who lived abroad 2+ years and stay under 3 months</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout"><strong>Is a convenience-store snack run really worth it?</strong> On its own, rarely — a ₩4,000 coffee and a gimbap won't reach ₩15,000. But a basket of banana milk, coffee candy, ramyeon and snacks for gifts easily does, and it's the same one-minute process. In 2026, convenience-store tax refund transactions rose five- to seventeen-fold on last year — mostly Taiwanese, Chinese and Japanese visitors buying exactly those things.</div>
+
+<h2 id="numbers">2. The three numbers that decide everything</h2>
+
+<p>All three count the price <strong>with VAT included</strong> — the number on the shelf, before the refund is taken off. They come from Korea's special VAT rule for foreign tourists (<strong>Presidential Decree 35947, in force 2 January 2026</strong>) and the Korea Tourism Organization's guide.</p>
+
+<ul>
+<li><strong>₩15,000 minimum, per receipt.</strong> One receipt at one shop. Two ₩9,000 receipts can't be added together. The floor dropped from ₩30,000 on 1 January 2024 — guides still printing ₩30,000 are out of date.</li>
+<li><strong>Under ₩1,000,000, per purchase.</strong> The law says <em>under</em> (100만원 미만), so a basket of exactly ₩1,000,000 is too big. If the shop lets you split the payment into two receipts of under ₩1,000,000 each, both can get the instant refund.</li>
+<li><strong>₩5,000,000 or less, per trip.</strong> A running total across every shop and every day since you entered Korea — the shop checks it against your passport record. The old ₩500,000 / ₩2,500,000 limits were doubled in 2024; guides quoting those are stale too.</li>
+</ul>
+
+<p>Above those limits it isn't a dead end — you just switch to the <strong>refund slip route</strong> and claim at the airport (no upper limit) or a city refund desk (up to ₩6,000,000 per receipt, card guarantee). That's section 9.</p>
+
+<div class="kin-callout warn"><strong>Track the trip total as you shop.</strong> Five coats at ₩999,000 each come to ₩4,995,000 — then the next ₩500,000 bag can't get an instant refund, because the cap counts every instant-refund purchase since you arrived. Our free <a href="https://tools.alssol79.com/tax-free-checker.html" target="_blank" rel="noopener">Korea Instant Tax Refund Checker &amp; Receipt Tracker</a> keeps the running total and tells you what room is left.</div>
+
+<h2 id="oliveyoung">3. Olive Young: what actually happens at the counter</h2>
+
+<p>Olive Young is where most visitors meet the instant refund — and where most of the confusion happens, because <strong>the rule is the branch, not the brand</strong>. Tax refund shops are designated one by one by the tax office, and offering instant refund is each shop's choice.</p>
+
+<p>VisitKorea listed <strong>468 Olive Young tax-refund branches, 456 of them offering the instant refund</strong>, in late 2026 — most, but not all, of the chain. The Myeongdong Town Global flagship (53 Myeongdong-gil, Jung-gu; daily 10:00–22:30) is one of them and publishes an English FAQ for visitors.</p>
+
+<ul>
+<li><strong>Look for the sign, then ask.</strong> A “Tax Free” sticker or logotype at the door or counter. Olive Young's Korean store search also has two filters — 택스리펀드 (tax refund) and 택스리펀드(즉시환급) (instant) — to check a branch before you go.</li>
+<li><strong>Use a staffed counter, not self-checkout.</strong> The cashier has to scan your passport with the register's reader; the self-checkout kiosks normally can't do it.</li>
+<li><strong>Hand over your physical passport before paying.</strong> A phone photo, a copy or your alien registration card won't work. Staying more than 6 months in Korea? You don't qualify as a tourist — you'll pay full price.</li>
+<li><strong>Watch the basket total.</strong> Olive Young's own list excludes <strong>hygiene products, shopping bags and dried fruit</strong> from the refund total, so the eligible items still have to reach ₩15,000.</li>
+<li><strong>No passport on you?</strong> You pay full price and get a tax refund slip to claim at the airport (section 9). Some branches will just tell you to come back with the passport — if you're nearby, that's the easiest fix.</li>
+</ul>
+
+<div class="kin-callout tip"><strong>Free tool: Korea Instant Tax Refund Checker →</strong> <a href="https://tools.alssol79.com/tax-free-checker.html" target="_blank" rel="noopener">tools.alssol79.com/tax-free-checker.html</a> — type in a receipt total, pick Olive Young or a convenience store, and it tells you whether the instant refund works, the estimated refund, your remaining ₩5,000,000 trip room, and the Korean sentence to show the cashier. It also tracks each receipt you've claimed in your browser. Free, no sign-up.</div>
+
+<h2 id="convenience">4. Convenience stores: CU, GS25, 7-Eleven</h2>
+
+<p>Yes — Korean convenience stores give the instant refund too, and the number of branches is growing fast. The catch: <strong>only participating stores</strong>, and they are concentrated where visitors actually shop.</p>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4RtEwJpKL9wiaWGQgJObqhoCgS2CtVH-Ekx5SSvn5nGH30IC-kYOlVXTNixXJEih3r2ML54siRc-iO4w-huvQXqpK1BQwGvUXWG6G_y4mSTmK9PdD4beU8gGNGMtb4xRHaE8mK47ld4YmB3HzMBBnTNfm9L2YWZujrp-85A7ncWSmh0-u_Xz2KgdIMSU/s1344/tax-refund-convenience-store.png" alt="A traveler hands a passport to a cashier at a Korean convenience store counter beside cup ramyeon, banana milk and a TAX FREE sticker" width="1344" height="756" />
+<figcaption>Only branches with the “Immediate Tax Refund” or “Tax-Refund 운영점” sticker can scan your passport and take the tax off at the till.</figcaption>
+</figure>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Chain</th><th>Instant-refund branches (Nov 2026)</th><th>What to know</th></tr></thead>
+<tbody>
+<tr><td><strong>CU</strong></td><td>About <strong>800</strong></td><td>Official Tax-Refund service page; look for the “Tax-Refund 운영점” sticker. Scans physical or mobile passport.</td></tr>
+<tr><td><strong>GS25</strong></td><td>About <strong>690</strong></td><td>Concentrated in tourist areas (Incheon Airport, Myeongdong, Seongsu, Jeju). Physical or Trip.PASS mobile passport.</td></tr>
+<tr><td><strong>7-Eleven</strong></td><td>About <strong>500</strong>, heading to 1,000</td><td>Fastest growth in 2026 (17× more refund transactions Jan–Oct); plans to double the branch count.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Together that's about <strong>2,000 convenience stores</strong> — under a tenth of Korea's tax-refund shops — clustered in Seoul, Jeju and Busan. Don't assume the branch next to your hotel does it: the Korea Tourism Organization publishes an <strong>immediate-refund convenience store map</strong> on its convenience-store page, and every participating shop has a sticker at the door or counter.</p>
+
+<h3>What doesn't count at a convenience store</h3>
+
+<p>This is the part that trips people up, because convenience stores sell a lot of things that carry no VAT or are excluded on purpose:</p>
+
+<ul>
+<li><strong>Cigarettes</strong> — explicitly excluded under the rule in force from 2 January 2026, and at convenience stores.</li>
+<li><strong>Alcohol</strong> — soju, beer and some other alcoholic drinks.</li>
+<li><strong>Non-taxed goods</strong> — plain milk, fruit, vegetables and sanitary pads (there's no VAT in the price to give back).</li>
+<li><strong>Ready-made food and services</strong> — cooked or fresh-made items, and services.</li>
+<li><strong>Anything opened or used</strong> before you leave Korea.</li>
+</ul>
+
+<p>What does count? Taxable packaged food and goods: instants like <strong>ramyeon, snacks, banana milk, Greek yogurt, coffee candy</strong> and character goods. In 2026 the top refund purchases were xylitol coffee candy at CU and 7-Eleven, and Greek yogurt, banana milk and Dubai chocolate tins at GS25.</p>
+
+<div class="kin-callout"><strong>One payment to reach ₩15,000.</strong> If your items come to ₩13,000, add one more thing — or pay for your friend's snack in the same transaction. Each receipt is judged on its own; two ₩12,000 payments get nothing. And say it <em>before</em> the cashier starts scanning.</div>
+
+<h2 id="howmuch">5. How much do you actually get back?</h2>
+
+<p>Not the full 10% VAT. Korean shelf prices already include VAT — it's about <strong>price ÷ 11</strong>, roughly 9.09%. The refund operator keeps a fee, so the refund is a staircase set out in a table, usually <strong>5–8%</strong> of what you spend. Olive Young puts it at 5–8%, rounded to ₩1,000 increments.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>One receipt (tax included)</th><th>Estimated refund</th><th>Share of price</th></tr></thead>
+<tbody>
+<tr><td>₩15,000 – ₩29,999</td><td><strong>₩1,000</strong></td><td>3.3 – 6.7%</td></tr>
+<tr><td>₩30,000 – ₩49,999</td><td><strong>₩2,000</strong></td><td>4.0 – 6.7%</td></tr>
+<tr><td>₩50,000 – ₩74,999</td><td><strong>₩3,000</strong></td><td>4.0 – 6.0%</td></tr>
+<tr><td>₩75,000 – ₩99,999</td><td><strong>₩5,000</strong></td><td>5.0 – 6.7%</td></tr>
+<tr><td>₩100,000 – ₩124,999</td><td><strong>₩7,000</strong></td><td>5.6 – 7.0%</td></tr>
+<tr><td>₩200,000 – ₩224,999</td><td><strong>₩12,000</strong></td><td>5.3 – 6.0%</td></tr>
+<tr><td>₩500,000 – ₩549,999</td><td><strong>₩35,000</strong></td><td>6.4 – 7.0%</td></tr>
+<tr><td>₩999,999 (top instant band)</td><td><strong>₩68,000</strong></td><td>6.8%</td></tr>
+<tr><td>₩1,000,000 and up</td><td>No instant refund — claim at the airport or a city desk</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The table above is <strong>Global Tax Free's</strong> published band table. Other operators (Global Blue, Easy Tax Refund, NICE, CubeRefund) run slightly different tables — the amount on your receipt, slip or kiosk screen is the final one.</p>
+
+<p><strong>Look at the staircase.</strong> A ₩100,000 basket returns ₩7,000 (7.0%), but a ₩120,000 basket returns the same ₩7,000 (5.8%). Adding a ₩25,000 item to a ₩99,000 basket pushes you to the next band; adding ₩1,000 doesn't. If you're just under a break (₩74,999, ₩99,999, ₩124,999), a small extra is often worth it.</p>
+
+<div class="kin-callout tip"><strong>Need the refund in dollars or yen?</strong> The <a href="https://tools.alssol79.com/#tax-refund" target="_blank" rel="noopener">Korea tourist tax refund calculator</a> on Korea Travel Tools converts the refund into 15 currencies and handles airport and city-desk claims for one receipt.</div>
+
+<h2 id="excluded">6. What never qualifies</h2>
+
+<p>Even inside a participating shop, these get no refund — and they don't count toward the ₩15,000 minimum:</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Item</th><th>Why not</th></tr></thead>
+<tbody>
+<tr><td><strong>Tobacco</strong></td><td>Excluded under the rule in force from 2 January 2026; convenience stores also exclude cigarettes</td></tr>
+<tr><td><strong>Alcohol</strong> (soju, beer and others)</td><td>Convenience stores exclude alcohol; services and restricted goods are out under the national rule</td></tr>
+<tr><td><strong>Plain milk, fruit, vegetables, sanitary pads</strong></td><td>Non-taxed goods — there is no VAT in the price</td></tr>
+<tr><td><strong>Ready-made / cooked food, restaurant meals</strong></td><td>Services and foods customs can't verify as goods are excluded</td></tr>
+<tr><td><strong>Hygiene products, shopping bags, dried fruit</strong></td><td>Olive Young's own exclusion list</td></tr>
+<tr><td><strong>Opened or used items</strong></td><td>Must leave Korea new, unopened and unused</td></tr>
+<tr><td><strong>Duty-free purchases</strong></td><td>Already sold without tax</td></tr>
+<tr><td><strong>Anything under ₩15,000 on the receipt</strong></td><td>No refund of any kind</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout warn"><strong>K-beauty note:</strong> cosmetics, sheet masks, perfume, clothes, bags, accessories and home appliances are all eligible. The exclusions above are about the <em>type</em> of item — a sheet mask you used before the airport is still a problem, so keep a few sealed until you've cleared the kiosk.</div>
+
+<h2 id="coupons">7. Coupons, sales and Olive Young deals: do they stack?</h2>
+
+<p>Yes — and the order matters. <strong>Discounts come off first; the refund is calculated on what you actually pay.</strong> That's good news for the amount you spend, and a trap for the ₩15,000 minimum.</p>
+
+<ul>
+<li><strong>Olive Young sales and global coupons stack with the refund.</strong> Apply the coupon at the register, then the refund is worked out on the reduced price. Olive Young Global runs a 5% in-store coupon (₩100,000 or more, up to ₩20,000 off) via its official Instagram and TikTok — participating branches, staffed counters only, check it before you go.</li>
+<li><strong>Watch the ₩15,000 line.</strong> An ₩18,000 item at 20% off is ₩14,400 — below the minimum, no refund. Add one sheet mask and the receipt qualifies again.</li>
+<li><strong>Payment-method discounts usually need a Korean card or Korean pay app.</strong> Tourist-district stores have offered extra discounts for Alipay, WeChat Pay, UnionPay and WOWPASS, but on specific promotions only.</li>
+<li><strong>At regular stores, the refund beats duty-free for the same coupon.</strong> A 10% coupon on a ₩100,000 item takes it to ₩90,000, then a 5–7% immediate refund brings it to about ₩85,000. The same 10% coupon at a duty-free shop stops at ₩90,000, because the price is already tax-free.</li>
+</ul>
+
+<h2 id="saythis">8. At the counter: the exact Korean sentence to say</h2>
+
+<p>Most staff in Olive Young and tourist-area convenience stores know the words “tax refund”. If you want to be certain, show this sentence on your phone — or read it out:</p>
+
+<div class="kin-callout tip"><strong lang="ko">여권으로 즉시환급(텍스프리) 해주세요</strong><br><em>Yeogwon-euro jeuk-si-hwan-geup (taek-seu-peu-ri) hae juseyo.</em><br>“Please give me the instant tax refund with my passport.”</div>
+
+<p>Just checking whether the branch does it? Ask <strong lang="ko">“택스리펀드(즉시환급) 되나요?”</strong> <em>(Taek-seu-peon-deu doe-na-yo?)</em> — “Do you offer the instant tax refund?”</p>
+
+<p>Then <strong>hand over the passport before the cashier starts scanning</strong>. The refund is part of the payment step: the cashier scans the passport, the register checks your trip total, and the discounted amount is what you pay. Once you've paid, it's too late to take the tax off at the till.</p>
+
+<p>For a big basket, say you want it <em>in one receipt</em> if you're near ₩1,000,000 — or ask them to split it into two payments under ₩1,000,000 if you're over.</p>
+
+<h2 id="backup">9. No passport, or a receipt over ₩1,000,000?</h2>
+
+<p>You switch to the <strong>general (post-departure) refund</strong>. Pay the full price, ask for a <strong>tax refund slip</strong>, and claim it later:</p>
+
+<ol>
+<li><strong>At the airport</strong> — no upper limit. Get customs confirmation and collect the money before you fly (section 10).</li>
+<li><strong>At a city refund desk</strong> — Myeongdong, Hongdae, Dongdaemun and others handle one receipt up to <strong>₩6,000,000</strong> with your passport, the refund slip and a credit card as guarantee. You still get customs confirmation on departure. Global Tax Free runs a desk on the second floor of Olive Young Myeongdong Town (10:00–22:00).</li>
+<li><strong>Mobile refund</strong> — some operators let you apply through their app after customs confirmation.</li>
+</ol>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Your situation</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>No physical passport, branch is a Tax Free shop</td><td>Pay full price, take the refund slip, claim at the airport or a city desk</td></tr>
+<tr><td>Branch doesn't offer instant refunds</td><td>Same — ask for the refund slip before you pay</td></tr>
+<tr><td>Receipt is exactly ₩1,000,000 or more</td><td>Ask to split into two payments under ₩1,000,000 each; otherwise refund slip</td></tr>
+<tr><td>You've hit the ₩5,000,000 trip cap</td><td>Refund slip → airport (no cap) or city desk</td></tr>
+<tr><td>The shop has no Tax Free logo at all</td><td>No refund — it isn't a registered tax refund shop</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout warn"><strong>Slips expire.</strong> The goods must leave Korea within <strong>3 months</strong> of purchase, unopened and unused. If you're still in Korea at the 3-month mark, you can't claim the slip. And if you took the instant refund and don't export the goods, the special rule stops applying to you (section 11).</div>
+
+<h2 id="airport">10. At Incheon Airport: kiosk, customs and the ₩75,000 myth</h2>
+
+<p>If you took the instant refund, there is <strong>nothing to claim</strong> at the airport — the tax is already yours. But the goods still have to leave Korea within 3 months, and customs can select them for inspection, so keep them unopened and the receipts reachable.</p>
+
+<p>If you're carrying refund slips, Incheon's own order is: <strong>customs confirmation in the departure hall first, money after security.</strong></p>
+
+<ol>
+<li><strong>Keep the goods in your hand luggage if you can.</strong> Check in normally, scan your passport and refund slips at the tax refund kiosk in the departure hall before security.</li>
+<li><strong>If the goods must go in a checked bag</strong>, tell the airline staff at check-in. They tag the bag for customs and hand it back to you. Go to the kiosk, then drop the bag on the large-baggage belt beside the customs desk after clearance.</li>
+<li><strong>If the kiosk flags you</strong>, take your passport, the unopened goods and the receipt to the customs desk: <strong>T1 on 3F near check-in counters E and J</strong>; <strong>T2 on 3F near counters F and G</strong>.</li>
+<li><strong>After security, collect the refund</strong> at the service counter or 24-hour kiosk in the duty-free zone: T1 near <strong>Gate 28</strong> (staffed 07:00–22:00), T2 near <strong>Gates 225, 249 and 274</strong> (staffed 07:30–21:30). Cash or credit card — airport refunds have no upper limit.</li>
+</ol>
+
+<div class="kin-callout"><strong>The ₩75,000 question.</strong> Many blogs say a refund of ₩75,000 or more (or a receipt over ₩75,000) always goes to a customs officer. Neither Korea Customs, the Korea Tourism Organization nor Incheon Airport publishes that figure. The law says customs selects goods by its own criteria — and the airport's instruction is simple: <em>go to the customs desk if the kiosk tells you to.</em> Treat the kiosk screen as the test, whatever the amount.</div>
+
+<h2 id="threemonths">11. What happens if the goods don't leave Korea</h2>
+
+<p>Both refund routes rest on one condition: the goods leave Korea within 3 months of purchase, unopened and unused. Under Article 6(4) of the decree, if goods bought with an instant refund don't leave in time, the special rule stops applying to <strong>you</strong> — not just that item — so later purchases lose the instant option, and the refunded tax can be collected back.</p>
+
+<p>In practice: don't claim the refund on things you plan to keep in Korea, and don't open cosmetics or wear clothes you might be asked to show at the airport.</p>
+
+<h2 id="mistakes">12. Common mistakes, fixed</h2>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Mistake</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>Asked for the refund after paying</td><td>Say it before the cashier scans — the refund is part of the payment, not an afterthought</td></tr>
+<tr><td>Coupon took the basket to ₩14,500</td><td>Add one item to get back over ₩15,000, or put all eligible items in one payment</td></tr>
+<tr><td>Bought a basket of exactly ₩1,000,000</td><td>Under ₩1,000,000 is the rule — ask to split into two receipts, or take a refund slip</td></tr>
+<tr><td>Left the passport at the hotel</td><td>Phone photos and copies don't work. You'll pay full price and need a slip → airport</td></tr>
+<tr><td>Went to an Olive Young or CU without the sticker</td><td>Check the branch first (Olive Young search filters, VisitKorea convenience-store map) or ask at the counter</td></tr>
+<tr><td>Used self-checkout at Olive Young</td><td>Kiosks normally can't scan a passport — use a staffed counter</td></tr>
+<tr><td>Expected a refund on soju, cigarettes or fresh milk</td><td>Excluded or non-taxed — they don't count</td></tr>
+<tr><td>Assumed 10% back</td><td>It's 5–8% after the operator's fee; the receipt shows the final amount</td></tr>
+<tr><td>Hit the ₩5,000,000 trip cap mid-shopping</td><td>Switch to refund slips and claim at the airport or a city desk</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="checklist">13. Quick checklist before you pay</h2>
+
+<ul class="kin-checklist">
+<li>Carry your <strong>physical passport</strong> whenever you shop — not a phone photo.</li>
+<li>Confirm the branch has the <strong>Tax Free / Immediate Tax Refund sticker</strong> (Olive Young: staffed counter; CU, GS25, 7-Eleven: participating stores).</li>
+<li>Make sure eligible items total <strong>₩15,000 or more after coupons</strong>, in one receipt.</li>
+<li>Keep the purchase <strong>under ₩1,000,000</strong> and your trip total <strong>₩5,000,000 or less</strong> — check both in the free <a href="https://tools.alssol79.com/tax-free-checker.html" target="_blank" rel="noopener">instant tax-free checker &amp; receipt tracker</a>.</li>
+<li>Say <strong lang="ko">“여권으로 즉시환급(텍스프리) 해주세요”</strong> and hand over the passport <em>before</em> payment.</li>
+<li>Check the receipt shows the tax-deducted total, and keep it with the goods.</li>
+<li>Keep the goods <strong>unopened and unused</strong>, and leave Korea within <strong>3 months</strong>.</li>
+<li>Refund slip instead? Scan your passport at the airport kiosk <strong>before</strong> checking bags, and go to the customs desk if the kiosk flags you.</li>
+<li>Collect the refund after security — T1 near Gate 28, T2 near Gates 225/249/274, or a 24-hour kiosk.</li>
+</ul>
+
+<h2 id="faq">14. FAQ</h2>
+
+<div class="kin-faq">
+<details open>
+<summary>Does Olive Young give an instant tax refund to tourists?</summary>
+<p>Yes, at most branches that display Tax Free signage and have a staffed counter. VisitKorea listed 468 Olive Young tax-refund branches, 456 of them offering the instant refund, in late 2026. Spend at least ₩15,000 after coupons, show your physical passport before paying, and the VAT comes off at the till.</p>
+</details>
+<details>
+<summary>What is the minimum spend for an Olive Young tax refund?</summary>
+<p>₩15,000 on one receipt, VAT included — on the price you actually pay after coupons and sale discounts. Hygiene products, shopping bags and dried fruit don't count toward it. The minimum dropped from ₩30,000 in January 2024.</p>
+</details>
+<details>
+<summary>Can I get a tax refund at CU, GS25 or 7-Eleven?</summary>
+<p>Yes, at participating branches only — look for the “Immediate Tax Refund” or “Tax-Refund 운영점” sticker. In November 2026 about 2,000 convenience stores offered it: CU around 800, GS25 around 690 and 7-Eleven around 500, concentrated in Seoul, Jeju and Busan tourist areas.</p>
+</details>
+<details>
+<summary>How much do I get back on a ₩100,000 receipt?</summary>
+<p>About ₩7,000 (7.0%) with Global Tax Free's table. Refunds run roughly 5–8% of the receipt, not the full 10% VAT — the refund operator keeps a fee. Other operators' tables differ slightly; your receipt or slip is final.</p>
+</details>
+<details>
+<summary>Do I need my physical passport for a Korea tax refund?</summary>
+<p>Yes. Shops scan the original passport at the till. A phone photo, copy or alien registration card is not accepted for an instant refund at Olive Young. Some CU and GS25 branches accept a mobile passport through the Trip.PASS app where the signs say so (700+ convenience stores and 1,000+ partner stores), but carry the physical passport to be safe.</p>
+</details>
+<details>
+<summary>What are the instant tax refund limits in 2026?</summary>
+<p>Under ₩1,000,000 per purchase (exactly ₩1,000,000 doesn't qualify) and ₩5,000,000 or less in total immediate refunds since you entered Korea — Presidential Decree 35947, in force 2 January 2026. Above that, pay full price and claim at the airport (no upper limit) or a city refund desk (up to ₩6,000,000 per receipt).</p>
+</details>
+<details>
+<summary>Can I get an instant refund on a ₩1,000,000 receipt?</summary>
+<p>No — the rule is “under ₩1,000,000”. Ask the shop to split the payment into two receipts under ₩1,000,000 each if they can; otherwise pay full price, take the refund slip and claim at the airport or a city desk.</p>
+</details>
+<details>
+<summary>Do I need a customs check at the airport after an instant refund?</summary>
+<p>Possibly. The goods must leave Korea within 3 months, and customs may select them. Scan your passport at the airport refund kiosk in the departure hall before checking your bag; if the kiosk flags you, take your passport, the unopened goods and the receipt to the customs desk. There is no official ₩75,000 cutoff — the kiosk decides.</p>
+</details>
+<details>
+<summary>What can't I get a tax refund on at a Korean convenience store?</summary>
+<p>Cigarettes, alcohol including soju and beer, non-taxed goods such as plain milk, fruit, vegetables and sanitary pads, ready-made food, and services. Opened or used items and duty-free purchases never qualify either.</p>
+</details>
+</div>
+
+<p class="kin-sources"><strong>Sources:</strong> Korea Tourism Organization — <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" rel="nofollow" target="_blank">Comprehensive Tax Refund Guide</a> (immediate refund limits, eligibility, procedures, airport counters); VisitKorea — <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173" rel="nofollow" target="_blank">Explore Korea like a local at Korean Convenience Stores</a> (4 December 2026 — immediate refund at participating stores, ₩15,000 / under ₩1,000,000 / ₩5,000,000, sticker, map); Visit Seoul — <a href="https://english.visitseoul.net/Tax-Refund" rel="nofollow" target="_blank">Tax Refund</a>; Korean law — <a href="https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031600355" rel="nofollow" target="_blank">외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정</a> (Presidential Decree 35947, in force 2 January 2026 — Article 6: under ₩1,000,000 per transaction, ₩5,000,000 per trip, 3-month export, loss of the special rule; Article 9: customs inspection; Article 10-4: city refund up to ₩6,000,000); Olive Young Myeongdong Town — <a href="https://myeongdongtown.oliveyoung.com/en/" rel="nofollow" target="_blank">official English guide</a> (instant refund FAQ, checked November 2026 — ₩15,000, physical passport, 5–8%, excluded hygiene products, shopping bags and dried fruit, hours 10:00–22:30); Korea Tourism Times (3 November 2026) — <a href="https://koreatourismtimes.com/article/2026-11-03/n9/en" rel="nofollow" target="_blank">Olive Young Instant Tax Refund 2026</a>; Seoul Economic Daily (17 November 2026) — <a href="https://en.sedaily.com/business/2026/11/17/foreign-tourists-flash-passports-at-korean-convenience" rel="nofollow" target="_blank">Convenience Store Tax Refunds Jump Tenfold as Tourists Flock to Korea</a> (CU ~800, GS25 ~690, 7-Eleven ~500, ~2,000 total; cigarettes and some alcohol excluded; top refund items); CU — official Tax-Refund (즉시환급) service page (participating stores only, excluded items, physical or mobile passport); Trip.PASS — <a href="https://www.trippass.net/resources/notion/submenu2_01/submenu2_01.html" rel="nofollow" target="_blank">Mobile Immediate Tax Refund</a>; Hantabi (14 November 2026) — <a href="https://hantabi.org/en/korea/articles/korea-tax-refund-stores" rel="nofollow" target="_blank">Korea Tax Refund Stores 2026</a> (VisitKorea's 468 Olive Young branches, 456 instant; Daiso ~100 mostly claim-only); Incheon International Airport — <a href="https://airport.kr/ap_en/1425/subview.do" rel="nofollow" target="_blank">Domestic Tax Refund Procedure</a> (kiosk, customs, checked-bag tag, counter hours); Korea Verified (26 September 2026) — <a href="https://koreaverified.com/korea-tax-refund-airport-kiosk/" rel="nofollow" target="_blank">Korea tax refund at Incheon Airport: kiosk and customs rules</a>; Areforme (8 December 2026) — <a href="https://areforme.com/korea-tax-refund-guide-instant-vs-airport/" rel="nofollow" target="_blank">Korea Tax Refund Guide 2026: Instant vs Airport Refund Limits</a> (no official ₩75,000 cutoff); Do Korea Right (1 December 2026) — <a href="https://dokorearight.com/en/tips/essentials/olive-young-shopping-guide/" rel="nofollow" target="_blank">Olive Young shopping guide</a> (5% global coupon, exclusions); Global Tax Free published refund table (via Korea Travel Tools). Verified December 28, 2026.</p>
