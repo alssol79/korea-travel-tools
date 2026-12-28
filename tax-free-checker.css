@@ -1,0 +1,560 @@
+/* Korea Travel Tools — Korea Instant Tax-Free Eligibility Checker & Receipt Tracker
+   Page-specific styles layered on styles.css */
+
+/* ---------- Hero ---------- */
+
+.tf-hero {
+  padding: 46px 0 18px;
+  text-align: center;
+}
+
+.tf-hero h1 {
+  margin: 0 auto 12px;
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 4.8vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  max-width: 15em;
+  text-wrap: balance;
+}
+
+.tf-hero h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.tf-hero .hero-lead {
+  max-width: 47em;
+}
+
+/* ---------- Workspace ---------- */
+
+.tf-workspace {
+  padding: 8px 0 10px;
+}
+
+.tf-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 22px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .tf-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tf-grid .inputs-card {
+    position: static;
+  }
+}
+
+.store-chips .chip {
+  padding: 7px 12px;
+  font-size: 0.77rem;
+}
+
+/* three-option segmented control (Tax Free sign) */
+.seg.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ---------- Result stats ---------- */
+
+.result-stats.four {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 18px;
+}
+
+@media (max-width: 1080px) {
+  .result-stats.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .result-stats.four {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Checks list ---------- */
+
+.cap-check.ask {
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+}
+
+/* ---------- Store rules card ---------- */
+
+.store-note-body {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.store-note-body strong {
+  color: var(--ink);
+}
+
+/* ---------- Cashier phrase card ---------- */
+
+.phrase-card {
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(180deg, #ffffff 0%, #f3faf7 100%);
+}
+
+.phrase-ko {
+  margin: 10px 0 4px;
+  font-size: clamp(1.25rem, 3.2vw, 1.55rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: var(--accent-ink);
+  word-break: keep-all;
+}
+
+.phrase-rom {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.phrase-en {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+}
+
+.phrase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+
+.copy-btn {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 38px;
+  transition: background 0.15s ease;
+}
+
+.copy-btn:hover {
+  background: var(--accent-2);
+}
+
+.phrase-alt {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.phrase-alt strong {
+  color: var(--ink-2);
+}
+
+/* ---------- Trip receipt tracker ---------- */
+
+.trip-section {
+  padding: 6px 0 12px;
+}
+
+.trip-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 22px 24px 20px;
+}
+
+.trip-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 14px;
+}
+
+.trip-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+.trip-head p {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  max-width: 46em;
+}
+
+.trip-count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 5px 11px;
+  white-space: nowrap;
+}
+
+.trip-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 560px) {
+  .trip-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.trip-stat {
+  background: #faf7f0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 11px 13px;
+  min-width: 0;
+}
+
+.trip-stat .label {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.trip-stat .value {
+  display: block;
+  margin-top: 2px;
+  font-size: 1.28rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.trip-stat .sub {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.trip-gauge-wrap {
+  margin-bottom: 14px;
+}
+
+.trip-gauge {
+  height: 12px;
+  border-radius: 999px;
+  background: #ede6d9;
+  overflow: hidden;
+}
+
+.trip-gauge-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #157a68 0%, #0e5c50 100%);
+  transition: width 0.25s ease;
+}
+
+.trip-gauge-fill.near {
+  background: linear-gradient(90deg, #d99a2b 0%, #b26a10 100%);
+}
+
+.trip-gauge-text {
+  margin: 6px 0 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.trip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.trip-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 9px 12px;
+  background: #fff;
+}
+
+.trip-item-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.trip-store {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.trip-meta {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.trip-item-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}
+
+.trip-item-right strong {
+  font-size: 0.92rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.trip-remove {
+  border: 1px solid var(--line-2);
+  background: #fff;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 32px;
+}
+
+.trip-remove:hover {
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+.trip-empty {
+  margin: 4px 0 0;
+  padding: 14px 15px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--muted);
+  background: #fcfaf5;
+}
+
+.trip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px dashed var(--line);
+}
+
+.trip-actions .fine {
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.clear-trip {
+  border: 1px solid var(--line-2);
+  background: #fff;
+  color: var(--ink-2);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.clear-trip:hover {
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+.clear-trip.is-armed {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+
+/* ---------- Content helpers ---------- */
+
+.num-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .num-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.num-tile {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 15px 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+.num-tile .num-kicker {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.num-tile .num-big {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.num-tile p {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+/* store table: left-align every column and wrap on phones */
+.refund-table.tf-table th,
+.refund-table.tf-table td {
+  text-align: left;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.refund-table.tf-table td:first-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .refund-table.tf-table {
+    min-width: 0;
+    font-size: 0.76rem;
+  }
+  .refund-table.tf-table th,
+  .refund-table.tf-table td {
+    padding: 8px 8px;
+  }
+  .refund-table.tf-table td:first-child {
+    white-space: normal;
+  }
+}
+
+/* add-to-trip card */
+.add-card .copy-btn {
+  width: 100%;
+  min-height: 44px;
+  font-size: 0.84rem;
+}
+
+.add-card .copy-btn:disabled {
+  background: #ece6da;
+  border-color: var(--line-2);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.add-card .hint {
+  margin-top: 8px;
+}
+
+.add-card .hint:empty {
+  display: none;
+}
+
+.add-card .hint:not(:empty) {
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.korean-inline {
+  font-weight: 700;
+  color: var(--accent-ink);
+}
+
+/* ordered steps (reuse check-list from ktx page) */
+.check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.check-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  box-shadow: var(--shadow-soft);
+}
+
+.check-list li .num {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+}
+
+.check-list li strong {
+  color: var(--ink);
+}
