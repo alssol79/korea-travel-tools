@@ -197,7 +197,7 @@
     var minOk = amount >= MIN;
     var perOk = amount > 0 && amount < PER_CAP;
     var tripWith = spent + amount;
-    var tripOk = amount > 0 && tripWith <= TRIP_CAP;
+    var tripOk = tripWith <= TRIP_CAP;
     var passportOk = st.passport;
     var signOk = st.sign === "yes";
     var signNo = st.sign === "no";
@@ -323,7 +323,7 @@
       addBtn.textContent = "Add " + fmtWon(amount) + " to my trip";
     } else {
       addBtn.disabled = true;
-      addBtn.textContent = "Only instant-eligible receipts can be added";
+      addBtn.textContent = amount <= 0 ? "Enter a receipt total to add" : "Only instant-eligible receipts can be added";
     }
 
     renderTracker(receipts);
@@ -452,7 +452,7 @@
           clearArmed = false;
           clearTripBtn.textContent = "Start a new trip";
           clearTripBtn.classList.remove("is-armed");
-        }, 3500);
+        }, 8000);
       } else {
         clearTimeout(clearTimer);
         clearArmed = false;
