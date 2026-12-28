@@ -438,7 +438,8 @@
       if (!ok) return;
       receipts.push({ store: st.store, amount: st.amount, refund: res.refund, ts: Date.now() });
       saveReceipts(receipts);
-      addNote.textContent = "Added — " + fmtWon(res.refund) + " refunded. Your trip total is now " + fmtWon(spent + st.amount) + " of ₩5,000,000. Change the amount for your next receipt.";
+      addNote.textContent = "Added — " + fmtWon(res.refund) + " refunded. Your trip total is now " + fmtWon(spent + st.amount) + " of ₩5,000,000. Enter your next receipt above.";
+      amountInput.value = "";
       render();
     });
 
