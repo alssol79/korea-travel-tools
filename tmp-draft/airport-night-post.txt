@@ -1,0 +1,426 @@
+<style>
+@media (max-width:640px){
+  table.kin-table{min-width:0!important;font-size:13.5px!important}
+  table.kin-table th,table.kin-table td{padding:8px 8px!important}
+  table.kin-table th{font-size:11.5px!important}
+  .kin-tldr{padding:15px 16px!important}
+  .kin-toc{padding:14px 16px 12px!important}
+  .kin-callout{padding:12px 14px!important;font-size:15px!important}
+  .kin-checklist li{font-size:15px!important}
+}
+</style>
+
+<p class="kin-updated">Last updated: December 29, 2026 · AREX first and last trains, Seoul late-night bus timetables, taxi meter rates and tolls checked against Incheon International Airport, AREX and Seoul Metropolitan Government pages</p>
+
+<p>Your flight lands at Incheon at 11:10 p.m. You clear immigration, grab your bag, and walk out of arrivals at 11:40 — two minutes after the last train to Seoul Station has left. The airport is still busy, but the subway map on your phone now looks useless, and every blog you saved was written in 2023.</p>
+
+<p>It's not a dead end. Incheon Airport runs four night buses into Seoul until almost 5 a.m., taxis queue around the clock, and the first train leaves again at 05:14. What catches people out is <strong>which</strong> option still works at the exact minute they clear arrivals — and the half-truths still floating around online (N6001 hasn't existed since August 2025; the 23:56 train does not go to Seoul Station).</p>
+
+<p>This is the 2026 playbook: last trains, every late-night bus with its bay and fare, what the taxi meter should show at 2 a.m., and the Korean sentences to show at the ticket counter and to your driver.</p>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9XMmJHO7HQC0pqgsEx_C0AbAhsGB9CcPc_l7q17oMDTOgB11oJt3miGJkyK6KXs7f-LtaiUQFJGTaPGCzkte9ADjlK6HfO-cHljhUFLsdW8HwgTHY7NfSTQCzd13SJ31L1QH6oTqLr-7RdAl45HfzXt9g5lP-USmiHFyf5lvKt6ezTOLsAXm4DLeXs3c/s1344/airport-night-cover.png" alt="A traveller with a rolling suitcase looks at the transport signs inside Incheon Airport arrivals at night while a Korean night bus waits outside the glass" width="1344" height="756" />
+<figcaption>After the last train, the sign still points to buses and taxis — you just have to know which one runs at your hour.</figcaption>
+</figure>
+
+<div class="kin-tldr">
+<p class="kin-tldr-title">TL;DR — Quick Answer</p>
+<ul>
+<li><strong>Last AREX all-stop to Seoul Station: 23:38 from Terminal 1, 23:32 from Terminal 2.</strong> The 23:56 / 23:50 departures only go to Digital Media City (DMC). Express ends much earlier: 22:48 (T1) / 22:40 (T2).</li>
+<li><strong>After the train: four night buses — N6000, N6002, N6701, N6703</strong> (₩17,000–₩18,000 adult). For Seoul Station and Myeongdong take <strong>N6701</strong> (T1 bay 3B, T2 bay 18); for Hongdae and Dongdaemun <strong>N6002</strong>; for COEX and Jamsil <strong>N6703</strong>; for Gangnam Express Bus Terminal <strong>N6000</strong>. Tickets at the counter or machine — <strong>T-money is not accepted on board</strong>.</li>
+<li><strong>Between about 01:45 and 03:25 there is no bus at all</strong> — that's the gap. A metered taxi is ₩55,000–₩80,000 by day, +20–40% at night, plus a ₩3,200 toll; with 3–4 people it costs about the same as four bus tickets. International Taxi's fixed ₩70,000–₩95,000 (tolls included, day or night) is often cheaper than the meter after 23:00.</li>
+</ul>
+</div>
+
+<nav class="kin-toc" aria-label="Table of contents">
+<p class="kin-toc-title">Table of Contents</p>
+<ol>
+<li><a href="#answer">The 30-second answer</a></li>
+<li><a href="#arex">Last AREX train times: T1, T2, all-stop and Express</a></li>
+<li><a href="#dmc">The 23:56 train trap: Digital Media City only</a></li>
+<li><a href="#nightbus">The four Seoul night buses: routes, bays and times</a></li>
+<li><a href="#whichbus">Which night bus for your neighbourhood</a></li>
+<li><a href="#gap">The 01:45–03:25 gap: what to do if you land then</a></li>
+<li><a href="#taxi">Late-night taxi: meter, surcharge, tolls and real estimates</a></li>
+<li><a href="#international">International Taxi: the fixed price that includes tolls</a></li>
+<li><a href="#stands">Where to stand: taxi ranks and the “call van” scam</a></li>
+<li><a href="#apps">Uber, k.ride or Kakao T at 2 a.m.</a></li>
+<li><a href="#korean">Korean phrases for the ticket desk and the driver</a></li>
+<li><a href="#mistakes">Five mistakes late arrivals make</a></li>
+<li><a href="#checklist">Quick checklist before you land</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<h2 id="answer">1. The 30-second answer</h2>
+
+<p>What works depends on one number: <strong>the time you walk out of the arrivals hall</strong> — not your landing time. Immigration and baggage claim at Incheon can take anywhere from 20 to 90 minutes. Work back from the time you actually clear the doors.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>You're out of arrivals…</th><th>Best option</th><th>Cost (adult)</th></tr></thead>
+<tbody>
+<tr><td>Before 22:40 (T1) / 22:32 (T2)</td><td><strong>AREX Express</strong> to Seoul Station (non-stop, reserved seat)</td><td>₩13,000</td></tr>
+<tr><td>Before 23:28 (T1) / 23:22 (T2)</td><td><strong>AREX all-stop</strong> to Seoul Station (or Hongik Univ. for Hongdae)</td><td>₩4,750 / ₩5,350</td></tr>
+<tr><td>23:30 – 01:40</td><td><strong>Night bus</strong>: N6701 (Seoul Station, Myeongdong, DDP), N6002 (Hongdae, Dongdaemun), N6703 (COEX, Jamsil), N6000 (Gangnam Express Bus Terminal)</td><td>₩17,000–₩18,000</td></tr>
+<tr><td>01:45 – 03:20</td><td><strong>Taxi</strong> (the schedule gap — see section 6)</td><td>≈₩84,000–₩126,000 incl. toll</td></tr>
+<tr><td>03:20 – 04:50</td><td>Last night buses of the night (N6701 03:45, N6703 03:50, N6000 03:40, N6002 04:00 from T1)</td><td>₩17,000–₩18,000</td></tr>
+<tr><td>After 04:50</td><td><strong>First AREX all-stop</strong> at 05:14 (T1) / 05:08 (T2) — or a taxi</td><td>₩4,750 / ₩5,350</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout tip"><strong>Free tool: Incheon Airport Late-Night Arrival Planner →</strong> <a href="https://tools.alssol79.com/airport-night.html" target="_blank" rel="noopener">tools.alssol79.com/airport-night.html</a> — pick your terminal (T1/T2), the time you clear arrivals, your Seoul neighbourhood and how many people are travelling. It tells you the last AREX you can still catch, the next night bus with its bay and arrival time, your taxi estimate with the night surcharge and toll, and the Korean phrase to show the ticket desk or driver (with a full-screen “Show big” mode). Free, no sign-up.</div>
+
+<h2 id="arex">2. Last AREX train times: T1, T2, all-stop and Express</h2>
+
+<p>The Airport Railroad (AREX) runs two different trains on the same track. The <strong>All-stop</strong> train calls at every station (Gimpo Airport, Digital Media City, Hongik Univ., Gongdeok, Seoul Station and more) and takes a T-money card like the subway. The <strong>Express</strong> runs non-stop between the terminals and Seoul Station, with a reserved seat and its own ticket.</p>
+
+<p>Both stations sit on <strong>B1 of the Transportation Center</strong> in each terminal — follow the “Airport Railroad” signs down from the arrivals hall. Platforms are on B4 at Terminal 1 and B3 at Terminal 2.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Direction</th><th>Service</th><th>Terminal 1</th><th>Terminal 2</th></tr></thead>
+<tbody>
+<tr><td>Airport → Seoul Station</td><td>All-stop — first train</td><td><strong>05:14</strong></td><td><strong>05:08</strong></td></tr>
+<tr><td>Airport → Seoul Station</td><td>All-stop — last train to Seoul Station</td><td><strong>23:38</strong></td><td><strong>23:32</strong></td></tr>
+<tr><td>Airport → Seoul</td><td>All-stop — very last departure</td><td>23:56 <em>(DMC only)</em></td><td>23:50 <em>(DMC only)</em></td></tr>
+<tr><td>Airport → Seoul Station</td><td>Express — first / last</td><td>05:24 / <strong>22:48</strong></td><td>05:16 / <strong>22:40</strong></td></tr>
+<tr><td>Seoul Station → airport</td><td>All-stop — first / last</td><td colspan="2">05:20 / 23:40 <em>(24:00 to Geomam only)</em></td></tr>
+<tr><td>Seoul Station → airport</td><td>Express — first / last</td><td colspan="2">06:00 / 23:00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Fares (2026):</strong> All-stop ₩4,750 from Terminal 1 and ₩5,350 from Terminal 2 to Seoul Station with a transit card. A single-journey ticket costs ₩100 more plus a ₩500 deposit you get back at your destination. Express is ₩13,000 for adults and ₩9,500 for children aged 6–12.</p>
+
+<p><strong>Travel time:</strong> all-stop 59 minutes from T1 / 66 minutes from T2 to Seoul Station. Express 43 minutes from T1 / 51 minutes from T2. The Express runs 28 trains a day each way — 56 since 23 October 2026, when two extra midday departures were added. Its timetable is identical on weekdays, weekends and holidays.</p>
+
+<h3>All-stop fares by stop</h3>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Get off at</th><th>From T1</th><th>From T2</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><td>Gimpo Airport</td><td>₩4,350</td><td>₩4,950</td><td>Domestic flights, Line 5 and Line 9</td></tr>
+<tr><td>Digital Media City (DMC)</td><td>₩4,550</td><td>₩5,150</td><td>Where the very last train ends</td></tr>
+<tr><td><strong>Hongik Univ.</strong></td><td>₩4,650</td><td>₩5,250</td><td><strong>Hongdae</strong> — the train stops right there</td></tr>
+<tr><td>Gongdeok</td><td>₩4,650</td><td>₩5,250</td><td>Mapo, Line 5 and Line 6</td></tr>
+<tr><td>Seoul Station</td><td>₩4,750</td><td>₩5,350</td><td>Seoul Station, Myeongdong, Namdaemun, KTX</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout"><strong>Weekends:</strong> first and last trains are the same every day of the year. All-stop trains run every 8–15 minutes, but the minute-by-minute mid-day schedule can shift slightly on weekends and holidays — read the platform display, and check the destination on the front of the train. AREX hotline: 1599-7788.</div>
+
+<h2 id="dmc">3. The 23:56 train trap: Digital Media City only</h2>
+
+<p>Here is the mistake that appears in more old travel posts than any other: the <strong>23:56 (T1) and 23:50 (T2) trains do not go to Seoul Station</strong>. Their last stop is <strong>Digital Media City (DMC)</strong>, three stations short of Seoul Station (Hongik Univ. → Gongdeok → Seoul Station are still to come).</p>
+
+<p>If you are at the platform after 23:38 (T1) / 23:32 (T2) and before the very last departure, you have two options:</p>
+
+<ul>
+<li><strong>Take it to DMC and finish by taxi.</strong> From DMC a metered taxi to central Seoul is roughly ₩15,000–₩25,000 and 15–20 minutes — usually slower and dearer than the night bus that leaves the airport a few minutes later.</li>
+<li><strong>Skip it and take the night bus</strong> — the same money buys a direct ride to Seoul Station, Myeongdong, Hongdae or Dongdaemun.</li>
+</ul>
+
+<div class="kin-callout warn"><strong>Do not rely on the last train for a connection.</strong> If you clear arrivals at 23:25 at T1, you have about 13 minutes to walk to B1 and tap in; at T2 the last train leaves at 23:32. If your flight lands after 22:00, treat the night bus as your main plan rather than a backup.</div>
+
+<h2 id="nightbus">4. The four Seoul night buses: routes, bays and times</h2>
+
+<p>Incheon Airport runs four late-night limousine buses from <strong>both terminals</strong> into Seoul, roughly every 30–70 minutes between 23:20 and 04:50. They are official airport limousines — comfortable coaches with luggage space — and they are <strong>ticket-only</strong>.</p>
+
+<div class="kin-callout warn"><strong>N6001 to Seoul Station no longer exists.</strong> It was discontinued on <strong>1 August 2025</strong> and merged into N6002; for Seoul Station at night the bus is now <strong>N6701</strong>. On the same date N6000 (Gangnam Express Bus Terminal) began serving Terminal 2. If a guide quotes N6001 or a ₩9,000 fare, it is out of date.</div>
+
+<h3>Terminal 1 — bus stops on the 1F arrivals level, outside</h3>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Route</th><th>Bay</th><th>Departures from T1</th><th>Adult / child</th><th>Stops (minutes from T1)</th></tr></thead>
+<tbody>
+<tr><td><strong>N6000</strong></td><td>6A</td><td>00:10 · 00:50 · 01:30 · 02:10 · 03:40 · 04:20</td><td>₩17,000 / ₩10,000</td><td>Songjeong 40 (₩10,000) → Yeomchang 50 → <strong>Gangnam Express Bus Terminal 70</strong></td></tr>
+<tr><td><strong>N6002</strong></td><td>6A</td><td>00:00 · 00:30 · 01:00 · 01:40 · 04:00 · 04:40</td><td>₩17,000 / ₩10,000</td><td><strong>Hongik Univ. (Hongdae) 45</strong> → Four Seasons Hotel (Gwanghwamun) 60 → Heunginjimun (Dongdaemun) 75 → Cheongnyangni 90</td></tr>
+<tr><td><strong>N6701</strong></td><td>3B</td><td>23:50 · 00:40 · 01:40 · 03:45 · 04:40</td><td>₩18,000 / ₩12,000</td><td>Mapo 50 → <strong>Seoul Station 60</strong> → Euljiro Entrance (Lotte Hotel, Myeongdong) 65 → DDP 70</td></tr>
+<tr><td><strong>N6703</strong></td><td>3B</td><td>23:40 · 00:20 · 01:05 · 01:45 · 03:50 · 04:50</td><td>₩18,000 / ₩12,000</td><td>Seorae Village 50 → <strong>COEX (Samseong) 65</strong> → <strong>Jamsil Lotte World 70</strong> → Gangbyeon 80 → Gwangnaru 85</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Terminal 2 — B1 Transportation Center</h3>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Route</th><th>Bay</th><th>Departures from T2</th><th>Adult / child</th><th>Stops (minutes from T2)</th></tr></thead>
+<tbody>
+<tr><td><strong>N6000</strong></td><td>28</td><td>23:50 · 00:30 · 01:10 · 01:50 · 03:20 · 04:00</td><td>₩17,000 / ₩10,000</td><td>Songjeong 60 → Yeomchang 70 → Gangnam Express Bus Terminal 90</td></tr>
+<tr><td><strong>N6002</strong></td><td>30</td><td>23:40 · 00:10 · 00:40 · 01:20 · 03:40 · 04:20</td><td>₩17,000 / ₩10,000</td><td>Hongik Univ. 65 → Four Seasons 80 → Heunginjimun 95 → Cheongnyangni 110</td></tr>
+<tr><td><strong>N6701</strong></td><td>18</td><td>23:30 · 00:20 · 01:20 · 03:25 · 04:20</td><td>₩18,000 / ₩12,000</td><td>Mapo 70 → Seoul Station 80 → Euljiro Entrance 85 → DDP 90</td></tr>
+<tr><td><strong>N6703</strong></td><td>19</td><td>23:20 · 00:00 · 00:45 · 01:25 · 03:30 · 04:30</td><td>₩18,000 / ₩12,000</td><td>Seorae Village 70 → COEX 85 → Jamsil Lotte World 90 → Gangbyeon 100 → Gwangnaru 105</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Terminal 2 departures leave about <strong>20 minutes before</strong> the Terminal 1 times, and every stop time above is 20 minutes longer from T2 because the bus calls at T1 on the way out. Times after midnight are on the next calendar day — when you book on an app, make sure the date matches the departure, not your landing date.</p>
+
+<h3>How to buy a ticket</h3>
+
+<ul>
+<li><strong>At the airport:</strong> ticket counter or automated vending machine (the machines run 24 hours). Fares: N6000 / N6002 ₩17,000 adult, ₩10,000 child (6–12); N6701 / N6703 ₩18,000 adult, ₩12,000 child. Songjeong Station on N6000 is ₩10,000 / ₩6,000. Staff tickets and discount tickets are not accepted.</li>
+<li><strong>In advance:</strong> N6701 and N6703 can also be bought in the <strong>T-money GO</strong> app; N6000 and N6002 are sold at the airport counter and machines only.</li>
+<li><strong>T-money does not work on board.</strong> These are reserved-seat coaches sold by ticket — do not walk up and tap your card. Buy the ticket first, then go to the bay printed on it.</li>
+<li><strong>At your stop:</strong> give your big suitcase to the driver for the luggage hold and keep the claim tag.</li>
+</ul>
+
+<p>Operators: <strong>Airport Limousine</strong> (N6000, N6002) 02-2664-9898 · <strong>Korea Airport Limousine</strong> (N6701, N6703) 02-2667-0386.</p>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg16-at45QY2QJjZy7rPxc5SoYWW1EYsS_Xe1zq8bK7mqFw-SEJ6MJwzdyHJx6mM1klemF9mhV9RruJy6R4FFCQLiUBZhj6oJyfKigCeBHUcRvffyTKAhk8Z5Y8vOlyzWIDhypM8jsnlq_4Z9AXhezh1yN-fzcbRShx0R6Xlm4j9UOBuifWlzaYL09zxmI/s1344/airport-night-taxi.png" alt="A Seoul taxi waits at a lit airport rank at night with its door open while a driver waves a traveller with two suitcases toward the back seat" width="1344" height="756" />
+<figcaption>If the night buses have gone, the marked taxi rank runs 24 hours — walk past anyone who approaches you inside the terminal.</figcaption>
+</figure>
+
+<h2 id="whichbus">5. Which night bus for your neighbourhood</h2>
+
+<p>Pick the stop closest to your hotel — Seoul is big, and a “Seoul Station” bus will not help if you are staying in Jamsil.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>You're staying in</th><th>Bus</th><th>Get off at</th><th>Time from T1</th><th>Then</th></tr></thead>
+<tbody>
+<tr><td><strong>Seoul Station</strong></td><td>N6701</td><td>Seoul Station</td><td>60 min</td><td>You're there</td></tr>
+<tr><td><strong>Myeongdong</strong></td><td>N6701</td><td>Euljiro Entrance (Lotte Hotel)</td><td>65 min</td><td>7-minute walk</td></tr>
+<tr><td><strong>Hongdae</strong></td><td>N6002</td><td>Hongik Univ.</td><td>45 min</td><td>Short walk (or AREX all-stop, ₩4,650)</td></tr>
+<tr><td><strong>Dongdaemun / DDP</strong></td><td>N6701</td><td>Dongdaemun Design Plaza</td><td>70 min</td><td>You're there (N6002 also stops at Heunginjimun, 75 min, ₩17,000)</td></tr>
+<tr><td><strong>Gangnam (COEX)</strong></td><td>N6703</td><td>COEX (Samseong)</td><td>65 min</td><td>Gangnam station: ~10-min taxi (₩7,000–₩10,000)</td></tr>
+<tr><td><strong>Jamsil</strong></td><td>N6703</td><td>Jamsil Lotte World</td><td>70 min</td><td>You're there</td></tr>
+<tr><td><strong>Gangnam Express Bus Terminal</strong></td><td>N6000</td><td>Gangnam Express Bus Terminal</td><td>70 min</td><td>You're there</td></tr>
+<tr><td><strong>Itaewon</strong></td><td>N6701</td><td>Seoul Station</td><td>60 min</td><td>~10-min taxi (₩9,000–₩12,000) — no night bus enters Itaewon</td></tr>
+<tr><td><strong>Yeouido</strong></td><td>N6701</td><td>Mapo Station</td><td>50 min</td><td>~10-min taxi (₩9,000–₩12,000) — or N6000 to Yeomchang</td></tr>
+<tr><td><strong>Gwanghwamun</strong></td><td>N6002</td><td>Four Seasons Hotel</td><td>60 min</td><td>You're there</td></tr>
+<tr><td><strong>Cheongnyangni</strong></td><td>N6002</td><td>Cheongnyangni Station</td><td>90 min</td><td>You're there</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout tip"><strong>Not sure which stop is nearest?</strong> Enter your terminal, time and neighbourhood in the <a href="https://tools.alssol79.com/airport-night.html" target="_blank" rel="noopener">Incheon Airport Late-Night Arrival Planner</a> — it compares the AREX, the right night bus and the taxi side by side, with your arrival time at each stop and the per-person taxi cost.</div>
+
+<h2 id="gap">6. The 01:45–03:25 gap: what to do if you land then</h2>
+
+<p>After the 01:40–01:50 departures, the night-bus schedule goes quiet for about two hours:</p>
+
+<ul>
+<li>N6701: last 01:40 (T1) → next 03:45 (T1) / 03:25 (T2)</li>
+<li>N6703: last 01:45 (T1) → next 03:50 (T1) / 03:30 (T2)</li>
+<li>N6000: last 02:10 (T1) → next 03:40 (T1) / 03:20 (T2)</li>
+<li>N6002: last 01:40 (T1) → next 04:00 (T1) / 03:40 (T2)</li>
+</ul>
+
+<p>If you clear arrivals in that window you have three choices: wait roughly two hours in the airport; take the first AREX at 05:14 (T1) / 05:08 (T2); or take a taxi. With <strong>two or more people</strong>, the taxi is usually the right call — see the numbers below. A taxi at 02:00 carries the 20% night surcharge (not 40%), which makes it noticeably cheaper than at midnight.</p>
+
+<h2 id="taxi">7. Late-night taxi: meter, surcharge, tolls and real estimates</h2>
+
+<p>Seoul taxi fares are set by the city and the meter starts when the car moves. In 2026 a regular (mid-size) Seoul taxi charges <strong>₩4,800 for the first 1.6 km</strong> in daytime, then ₩100 per 131 m or ₩100 per 30 seconds in slow traffic. From 22:00 to 04:00 the rates rise:</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Regular taxi</th><th>Day 04:00–22:00</th><th>22:00–23:00 &amp; 02:00–04:00 (+20%)</th><th>23:00–02:00 (+40%)</th></tr></thead>
+<tbody>
+<tr><td>Base fare (first 1.6 km)</td><td>₩4,800</td><td>₩5,800</td><td>₩6,700</td></tr>
+<tr><td>Per 131 m</td><td>₩100</td><td>₩120</td><td>₩140</td></tr>
+<tr><td>Per 30 s in slow traffic</td><td>₩100</td><td>₩120</td><td>₩140</td></tr>
+<tr><td>Deluxe / large taxi</td><td>₩7,000 for 3 km<br>₩200 per 151 m · 36 s</td><td colspan="2">22:00–04:00: ₩8,400 base · ₩240 per 151 m · 36 s (+20%)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Three things that surprise visitors</h3>
+
+<ul>
+<li><strong>No out-of-city surcharge.</strong> Incheon Airport, Seoul, Incheon, Gimpo, Bucheon, Goyang and Gwangmyeong form one shared taxi zone. A Seoul taxi must <em>not</em> add the 20% out-of-city surcharge on a trip between the airport and Seoul. If a driver adds it, that is an overcharge.</li>
+<li><strong>Tolls are extra.</strong> ₩3,200 on the Airport Expressway (Yeongjong Bridge), or ₩2,000 on Incheon Bridge (the Songdo route — cut from ₩5,500 on 18 December 2025). You pay the toll at cost, once, for the road actually driven.</li>
+<li><strong>The night surcharge is 40% at midnight, not 20%.</strong> It is +40% from 23:00 to 02:00, and +20% from 22:00–23:00 and 02:00–04:00. It applies to the base, distance and time rates — so the whole meter is about 40% higher at midnight.</li>
+</ul>
+
+<h3>Typical taxi estimates, 23:00–02:00</h3>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Destination</th><th>Daytime meter (toll extra)</th><th>23:00–02:00 incl. 40% + ₩3,200 toll</th><th>International Taxi flat</th></tr></thead>
+<tbody>
+<tr><td>Seoul Station</td><td>₩65,000–₩75,000</td><td><strong>₩94,000–₩108,000</strong></td><td>₩85,000</td></tr>
+<tr><td>Myeongdong</td><td>₩65,000–₩78,000</td><td><strong>₩94,000–₩112,000</strong></td><td>₩85,000</td></tr>
+<tr><td>Hongdae</td><td>₩55,000–₩65,000</td><td><strong>₩80,000–₩94,000</strong></td><td>₩75,000</td></tr>
+<tr><td>Itaewon</td><td>₩65,000–₩78,000</td><td><strong>₩94,000–₩112,000</strong></td><td>₩85,000</td></tr>
+<tr><td>Gangnam</td><td>₩65,000–₩80,000</td><td><strong>₩94,000–₩115,000</strong></td><td>₩90,000</td></tr>
+<tr><td>Jamsil</td><td>₩72,000–₩88,000</td><td><strong>₩104,000–₩126,000</strong></td><td>₩95,000</td></tr>
+<tr><td>Dongdaemun (DDP)</td><td>₩65,000–₩78,000</td><td><strong>₩94,000–₩112,000</strong></td><td>₩90,000</td></tr>
+<tr><td>Yeouido</td><td>₩58,000–₩70,000</td><td><strong>₩84,000–₩101,000</strong></td><td>₩75,000</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>These are estimates built from Seoul’s meter formula and published 2026 airport-to-Seoul fare guides — traffic, the route the driver takes, and waiting time all move the number. The meter or your app’s quote is final. Since December 2025, Seoul taxi receipts print <strong>“Meter Fare”</strong> and <strong>“Toll fee”</strong> separately in English, so you can check both lines.</p>
+
+<p><strong>Compare with the night bus:</strong> a direct bus is ₩17,000–₩18,000 per adult. A taxi beats the bus for value from <strong>three or four travellers</strong> (four N6701 tickets are ₩72,000 — close to a midnight taxi to central Seoul) and of course whenever the next bus is more than an hour away.</p>
+
+<h2 id="international">8. International Taxi: the fixed price that includes tolls</h2>
+
+<p><strong>International Taxi</strong> is Seoul’s official fixed-fare service for foreign visitors, running since 2009. Drivers speak English, Japanese or Chinese, the fare is fixed by Seoul district, tolls are included, and foreign cards are accepted. The price does not change with traffic or the time of day — which means <strong>after 23:00 the flat fare is often cheaper than the meter</strong>.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Zone</th><th>Seoul districts</th><th>Regular taxi</th><th>Deluxe / large</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>Gangseo-gu</td><td>₩70,000</td><td>₩100,000</td></tr>
+<tr><td>B</td><td>Yangcheon · Guro · Yeongdeungpo · Mapo · Eunpyeong · Seodaemun</td><td>₩75,000</td><td>₩110,000</td></tr>
+<tr><td>C</td><td>Geumcheon · Gwanak · Dongjak · Yongsan · Jung · Jongno</td><td>₩85,000</td><td>₩120,000</td></tr>
+<tr><td>D</td><td>Seocho · Gangnam · Seongdong · Dongdaemun · Seongbuk · Gangbuk</td><td>₩90,000</td><td>₩130,000</td></tr>
+<tr><td>E</td><td>Songpa · Gangdong · Gwangjin · Jungnang · Nowon · Dobong</td><td>₩95,000</td><td>₩140,000</td></tr>
+</tbody>
+</table>
+</div>
+
+<ul>
+<li><strong>Book:</strong> call <strong>1644-2255</strong> or ask at the airport information desk (24 hours ahead is recommended).</li>
+<li><strong>Pick up:</strong> Terminal 1 rank <strong>4C</strong>, Terminal 2 rank <strong>3C</strong>.</li>
+<li><strong>Who can use it:</strong> foreign visitors. The 20% international-passenger surcharge that may apply to a metered International Taxi is capped — combined with night and out-of-city surcharges the total is never more than 60% for a regular taxi.</li>
+</ul>
+
+<h2 id="stands">9. Where to stand: taxi ranks and the “call van” scam</h2>
+
+<p>The airport’s own taxi page warns about unlicensed “call vans” posing as taxis that solicit arriving passengers inside the terminal and overcharge them. A 2025 TV report found drivers with taxi stickers approaching people in the arrivals hall, running without a meter and quoting ₩130,000 to Yeouido — roughly double the real fare, cash only.</p>
+
+<div class="kin-callout warn"><strong>The rule is simple: walk past anyone who approaches you inside the terminal.</strong> Go to the marked rank outside arrivals and get in the next car in line. Check that the driver switches on the meter (미터기) before you move. If you are overcharged, keep the receipt and call <strong>1330</strong> (24-hour Korea Travel Hotline) or Incheon Airport on 1577-2600.</div>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Taxi type</th><th>Terminal 1 (1F)</th><th>Terminal 2 (1F)</th></tr></thead>
+<tbody>
+<tr><td><strong>Seoul regular taxi</strong></td><td><strong>5C · 6C · 6D</strong></td><td><strong>7C</strong></td></tr>
+<tr><td>Deluxe / large (jumbo)</td><td>7C / 8C</td><td>7D</td></tr>
+<tr><td>International Taxi / Smart Taxi</td><td>4C</td><td>3C</td></tr>
+<tr><td>Incheon taxi / Gyeonggi taxi</td><td>5D / 6D</td><td>5D / 6D</td></tr>
+<tr><td>Pre-booked taxi</td><td>1C · 14C</td><td>1C · 10C</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Seoul, Incheon and Gyeonggi taxis all charge the same meter rates from the airport, and all of them can take you into Seoul. Take whichever is next at the Seoul rank; there is no reason to accept a higher fixed price at the curb.</p>
+
+<h2 id="apps">10. Uber, k.ride or Kakao T at 2 a.m.</h2>
+
+<p>All three apps work at Incheon Airport, but they suit different travellers:</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>App</th><th>Sign-up &amp; card</th><th>Fees</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><td><strong>Uber Taxi</strong></td><td>Your existing Uber account; saved card or pay the driver</td><td>Speed Call +₩3,000 · Green +₩1,000 · regular call free</td><td>Dispatches licensed Korean taxis at Incheon T1/T2, Gimpo, Gimhae and Jeju airports. You can reserve up to 90 days ahead. In-app chat is translated.</td></tr>
+<tr><td><strong>k.ride</strong></td><td>Google, Apple or email — no Korean number needed; foreign cards, Alipay+, WeChat Pay, PayPal</td><td>10% of the meter</td><td>Kakao Mobility’s visitor app. English/Japanese/Chinese interface and translated chat; airport pickup and drop-off booking rolled out from June 2026.</td></tr>
+<tr><td><strong>Kakao T</strong></td><td>Korean phone number for SMS verification; Visa/Mastercard/JCB/Amex in app</td><td>Branded call types vary; regular call free</td><td>The app residents use. A foreign SIM often cannot receive the SMS code, and foreign card registration can fail — you can always choose “pay the driver”. Booster call (22:00–03:00) adds up to ₩4,000.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>If you plan to use Kakao T, install and verify it <em>before</em> you fly — a data-only eSIM cannot receive the SMS. Otherwise, <strong>Uber Taxi</strong> is the least friction if you already have the app, and <strong>k.ride</strong> is the simplest to register from scratch. Every Seoul taxi has a card reader that accepts Visa, Mastercard, JCB, Amex and UnionPay, so “pay the driver” is a safe fallback even without an app.</p>
+
+<h2 id="korean">11. Korean phrases for the ticket desk and the driver</h2>
+
+<p>Night staff at the bus counter usually speak some English, but showing the Korean sentence gets it done faster — and a driver who does not read English will understand this instantly.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Where</th><th>Korean</th><th>Say it like</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Bus ticket desk</td><td><strong>N6701 서울역행 승차권 두 장 주세요.</strong></td><td>N6701 Seoul-yeok-haeng seung-cha-gwon du jang ju-se-yo</td><td>Two tickets for N6701 to Seoul Station, please.</td></tr>
+<tr><td>Taxi driver</td><td><strong>서울역까지 가주세요. 미터기 켜주세요.</strong></td><td>Seoul-yeok-kkaji ga-ju-se-yo. Mi-teo-gi kyeo-ju-se-yo.</td><td>Please take me to Seoul Station. Please turn on the meter.</td></tr>
+<tr><td>Paying</td><td><strong>카드로 결제할게요.</strong></td><td>Ka-deu-ro gyeol-je-hal-ge-yo</td><td>I’ll pay by card.</td></tr>
+<tr><td>If overcharged</td><td><strong>영수증 주세요.</strong></td><td>Yeong-su-jeung ju-se-yo</td><td>Please give me the receipt.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Swap 서울역 (Seoul Station) for the Korean name of your area: 명동 Myeongdong, 홍대입구 Hongdae, 이태원 Itaewon, 강남 Gangnam, 잠실 Jamsil, 동대문 Dongdaemun, 여의도 Yeouido. The <a href="https://tools.alssol79.com/airport-night.html" target="_blank" rel="noopener">arrival planner</a> builds the sentence for you and has a full-screen “Show big” card to hold up to the driver; our separate <a href="https://tools.alssol79.com/taxi-card.html" target="_blank" rel="noopener">Taxi Show-Me Korean Address Card</a> does the same for any Korean address.</p>
+
+<h2 id="mistakes">12. Five mistakes late arrivals make</h2>
+
+<ol>
+<li><strong>Following a guide that still says N6001.</strong> The Seoul Station bus is N6701 now; N6001 ended on 1 August 2025.</li>
+<li><strong>Chasing the 23:50 / 23:56 train.</strong> It ends at Digital Media City, three stops before Seoul Station. The last train to Seoul Station is 23:38 (T1) / 23:32 (T2).</li>
+<li><strong>Trying to tap T-money on the night bus.</strong> Late-night airport buses are ticket-only — buy at the counter or a 24-hour vending machine first (N6701/N6703 also on the T-money GO app).</li>
+<li><strong>Accepting a ride inside the terminal.</strong> Illegal “call vans” quote up to double the fare and take cash only. Use the marked rank: T1 5C/6C/6D, T2 7C.</li>
+<li><strong>Counting landing time as arrival time.</strong> Immigration and bags can eat an hour. If you land after 22:00, plan around the night bus rather than the train.</li>
+</ol>
+
+<h2 id="checklist">13. Quick checklist before you land</h2>
+
+<ul class="kin-checklist">
+<li>✅ <strong>Find your terminal</strong> on the boarding pass — Terminal 2 (Korean Air, Delta, Air France and partners) is one AREX stop past T1 and its night buses leave 20 minutes earlier.</li>
+<li>✅ <strong>Note the time you expect to clear arrivals</strong>, not the landing time. Add 30–90 minutes for immigration and bags at peak hours.</li>
+<li>✅ <strong>Before 23:38 (T1) / 23:32 (T2)?</strong> Head to the AREX station on B1 (platforms B4 at T1, B3 at T2) and take any all-stop to Seoul Station; for Hongdae get off at Hongik Univ. Express ends at 22:48 / 22:40.</li>
+<li>✅ <strong>After the last train?</strong> T1 1F bay 6A (N6000, N6002) or 3B (N6701, N6703); T2 B1 bay 28 (N6000), 30 (N6002), 18 (N6701), 19 (N6703). Buy the ticket first — T-money does not work on board.</li>
+<li>✅ <strong>Check the 01:45–03:25 gap.</strong> If you clear arrivals then, decide early: taxi (20% surcharge, not 40%) or wait for the 05:14 (T1) / 05:08 (T2) first train.</li>
+<li>✅ <strong>Taxi:</strong> marked rank only (T1 5C/6C/6D, T2 7C); meter on; toll ₩3,200 (Yeongjong Bridge) or ₩2,000 (Incheon Bridge) paid at cost; no out-of-city surcharge. Fixed price? International Taxi 1644-2255, T1 4C / T2 3C.</li>
+<li>✅ <strong>Save the phrases:</strong> “N6701 서울역행 승차권 두 장 주세요” at the desk and “서울역까지 가주세요. 미터기 켜주세요.” to the driver — or generate them in the <a href="https://tools.alssol79.com/airport-night.html" target="_blank" rel="noopener">late-night arrival planner</a>.</li>
+<li>✅ <strong>Backup:</strong> install Uber or k.ride before you fly; Kakao T needs a Korean phone number for SMS.</li>
+</ul>
+
+<h2 id="faq">14. FAQ</h2>
+
+<div class="kin-faq">
+<details>
+<summary>What time is the last AREX train from Incheon Airport to Seoul?</summary>
+<p>All-stop: <strong>23:38 from Terminal 1 and 23:32 from Terminal 2</strong> to Seoul Station. The 23:56 (T1) and 23:50 (T2) departures go only to Digital Media City. Express: last departure <strong>22:48 from T1 and 22:40 from T2</strong>. First trains: T1 05:14 all-stop / 05:24 Express; T2 05:08 all-stop / 05:16 Express.</p>
+</details>
+<details>
+<summary>What is the best way from Incheon Airport to Seoul late at night?</summary>
+<p>Before 23:38 (T1) / 23:32 (T2) the AREX all-stop (₩4,750–₩5,350) is cheapest and quickest. After that, the night bus is the best value: N6701 to Seoul Station, Myeongdong and DDP; N6002 to Hongdae, Gwanghwamun and Dongdaemun; N6703 to COEX and Jamsil; N6000 to Gangnam Express Bus Terminal. From 3–4 travellers the taxi becomes competitive, and in the 01:45–03:25 gap it is usually the only sensible option.</p>
+</details>
+<details>
+<summary>Which night bus goes to Seoul Station or Myeongdong?</summary>
+<p><strong>N6701</strong> (₩18,000 adult). From T1: Mapo Station 50 min, <strong>Seoul Station 60 min</strong>, Euljiro Entrance (Lotte Hotel, for Myeongdong) 65 min, Dongdaemun Design Plaza 70 min; from T2 add 20 minutes. Board at T1 1F bay 3B or T2 B1 bay 18. The old N6001 to Seoul Station was discontinued in August 2025.</p>
+</details>
+<details>
+<summary>How much is the Incheon Airport night bus?</summary>
+<p><strong>N6000 and N6002: ₩17,000 adult / ₩10,000 child (6–12). N6701 and N6703: ₩18,000 / ₩12,000.</strong> N6000 to Songjeong Station is ₩10,000 / ₩6,000. Buy at the ticket counter or a 24-hour vending machine; N6701 and N6703 can also be bought in the T-money GO app. T-money is not accepted on board.</p>
+</details>
+<details>
+<summary>Where do I catch the night bus at Incheon Airport?</summary>
+<p><strong>Terminal 1:</strong> outside the 1F arrivals hall — bay 6A for N6000 and N6002, bay 3B for N6701 and N6703. <strong>Terminal 2:</strong> B1 Transportation Center — bay 28 (N6000), 30 (N6002), 18 (N6701), 19 (N6703). T2 departures are about 20 minutes earlier than T1.</p>
+</details>
+<details>
+<summary>How much is a taxi from Incheon Airport to Seoul at night?</summary>
+<p>Daytime meter estimates run about ₩55,000–₩80,000 to most of Seoul. At night add <strong>+40% from 23:00–02:00</strong> or +20% from 22:00–23:00 and 02:00–04:00, plus the ₩3,200 Airport Expressway toll (₩2,000 on Incheon Bridge). Myeongdong at 23:30 is about ₩94,000–₩112,000; Hongdae ₩80,000–₩94,000; Jamsil ₩104,000–₩126,000. International Taxi’s fixed ₩70,000–₩95,000 by district includes the tolls and does not change at night.</p>
+</details>
+<details>
+<summary>Is there an out-of-city surcharge from Incheon Airport to Seoul?</summary>
+<p>No. The airport and Seoul are in one shared taxi zone (with Incheon, Gimpo, Bucheon, Goyang and Gwangmyeong), so a Seoul taxi must not add the 20% out-of-city surcharge. The night surcharge still applies. Tolls are paid at cost on top of the meter.</p>
+</details>
+<details>
+<summary>What if I land between 2 AM and 3:30 AM?</summary>
+<p>That is the schedule gap: from T1 the N6701 stops at 01:40 and resumes at 03:45, N6703 at 01:45 and 03:50, N6000 at 02:10 and 03:40, N6002 at 01:40 and 04:00 (T2 about 20 minutes earlier). Take a marked taxi — the 20% night surcharge from 02:00–04:00 makes it cheaper than at midnight — or wait for the first AREX all-stop at 05:14 (T1) / 05:08 (T2).</p>
+</details>
+<details>
+<summary>Can I use Uber or Kakao T at Incheon Airport late at night?</summary>
+<p>Yes. <strong>Uber Taxi</strong> works at T1 and T2 with your existing account and saved card (Speed Call +₩3,000; Green +₩1,000). <strong>k.ride</strong> accepts foreign cards and Google/Apple/email sign-up with a 10% service fee. <strong>Kakao T</strong> needs a Korean phone number for SMS verification, which a foreign SIM may not receive. You can also just walk to the marked rank or call International Taxi on 1644-2255.</p>
+</details>
+<details>
+<summary>Is a late-night arrival at Incheon Airport safe?</summary>
+<p>Yes — the terminals are open and staffed 24 hours, the night buses and taxi ranks are inside the official transport areas, and there are convenience stores and rest areas in both terminals. Use the marked ranks, keep your luggage with you, and ignore anyone soliciting a ride inside the building.</p>
+</details>
+</div>
+
+<h2 id="sources">Sources</h2>
+
+<ul class="kin-sources">
+<li>Incheon International Airport — <a href="https://www.airport.kr/ap_en/1507/subview.do" target="_blank" rel="noopener">Seoul Late-Night Buses (Terminal 1)</a> and <a href="https://www.airport.kr/ap_en/1510/subview.do" target="_blank" rel="noopener">Terminal 2</a> — routes, fares, timetables, operators (checked 29 Dec 2026)</li>
+<li>Incheon International Airport — <a href="https://www.airport.kr/ap_en/1511/subview.do" target="_blank" rel="noopener">Airport Railroad Guide</a> — AREX station on B1 of the Transportation Center</li>
+<li>AREX (Airport Railroad) — station timetables and fare pages, October 2026 timetable (28 Express trains each way per day from 23 Oct 2026); hotline 1599-7788</li>
+<li>Seoul Metropolitan Government — <a href="https://news.seoul.go.kr/traffic/archives/1659" target="_blank" rel="noopener">서울 택시요금</a> (updated 14 Oct 2026) and <a href="https://world.seoul.go.kr/policy/transportation/modes-of-transport/taxi/" target="_blank" rel="noopener">Taxi — Seoul</a> (International Taxi fixed fares)</li>
+<li>Ministry of Land, Infrastructure and Transport — Airport Expressway toll ₩3,200 since Oct 2023; Incheon Bridge toll ₩2,000 from 18 Dec 2025</li>
+<li>Incheon International Airport — taxi stands, late-night surcharge by taxi type, International Taxi 1644-2255 and the “call van” overcharge warning</li>
+<li>2026 fare guides used for daytime taxi ranges and app details: Korea Step Guide (updated 29 Dec 2026), Jikim Life (27 Dec 2026), Korea Travel Note (22 Nov 2026), Seoul Fork (17 Dec 2026), Susu Sisters (11 Dec 2026)</li>
+<li>KBS &amp; Edaily (30 Jul 2025) — N6001 discontinued and night-bus network reform effective 1 Aug 2025</li>
+<li>Companion tool: <a href="https://tools.alssol79.com/airport-night.html" target="_blank" rel="noopener">Incheon Airport Late-Night Arrival Planner</a> on Korea Travel Tools</li>
+</ul>
+
+<p><em>Timetables and fares checked on 29 December 2026. Schedules can change on holidays and for road works — confirm at the airport counter or with the operator hotline before you rely on a time.</em></p>
