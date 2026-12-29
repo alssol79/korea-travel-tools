@@ -311,6 +311,41 @@
   cursor: pointer;
 }
 
+/* ---------- Mobile: unwrap option card rows ---------- */
+
+@media (max-width: 640px) {
+  .an-workspace .option {
+    padding: 15px 14px 13px;
+  }
+  .an-workspace .option-head {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .an-workspace .option-total {
+    text-align: left;
+  }
+  .an-workspace .option-total strong {
+    font-size: 1.08rem;
+  }
+  .an-workspace .option-name h3,
+  .an-workspace .option-sub,
+  .an-workspace .option-alt {
+    overflow-wrap: anywhere;
+  }
+  .an-workspace .breakdown li {
+    flex-direction: column;
+    gap: 1px;
+    padding-bottom: 3px;
+  }
+  .an-workspace .breakdown li span:last-child {
+    white-space: normal;
+    text-align: left;
+  }
+  .an-workspace .phrase-ko {
+    font-size: 1.12rem;
+  }
+}
+
 /* ---------- Content tables ---------- */
 
 .refund-table.an-table th,
