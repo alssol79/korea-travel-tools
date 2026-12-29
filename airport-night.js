@@ -382,7 +382,8 @@
         busLine = 'The last night bus has gone (' + fmt(r.lastBusAbs) + ')';
       }
       var arexLine = r.arexStatus === 'waiting' ? ', and the first AREX is at ' + fmt(r.firstAllAbs) + ' (in ' + humanWait(r.waitFirst) + ')' : '';
-      reason = busLine + arexLine + '. A metered taxi from the ' + term + ' rank takes about ' + d.taxiMin + ' min and costs ≈' + won(r.taxiLow) + '–' + won(r.taxiHigh) + ', including the ' + r.nf.label.toLowerCase() + ' and the ₩3,200 toll — ≈' + won(r.taxiPerLow) + '–' + won(r.taxiPerHigh) + ' per person' + (party > 1 ? ' split ' + party + ' ways' : '') + '.';
+      var surchargePart = r.nf.factor > 1 ? ('the night surcharge (' + r.nf.label + ') and the ₩3,200 toll') : 'the ₩3,200 toll (day rate, no night surcharge)';
+      reason = busLine + arexLine + '. A metered taxi from the ' + term + ' rank takes about ' + d.taxiMin + ' min and costs ≈' + won(r.taxiLow) + '–' + won(r.taxiHigh) + ', including ' + surchargePart + ' — ≈' + won(r.taxiPerLow) + '–' + won(r.taxiPerHigh) + ' per person' + (party > 1 ? ' split ' + party + ' ways' : '') + '.';
     }
 
     $('heroPill').textContent = pill;
