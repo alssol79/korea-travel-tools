@@ -166,7 +166,7 @@
   }
 
   function fmtD(mins) {
-    return fmt(mins) + (mins >= 1440 ? ' (next day)' : '');
+    return fmt(mins) + (mins >= 1440 ? ' the next day' : '');
   }
 
   function won(n) {
@@ -269,8 +269,8 @@
     var toll = 3200;
     var meterLow = r1000(d.taxiDay[0] * nf.factor);
     var meterHigh = r1000(d.taxiDay[1] * nf.factor);
-    var taxiLow = meterLow + toll;
-    var taxiHigh = meterHigh + toll;
+    var taxiLow = r1000(meterLow + toll);
+    var taxiHigh = r1000(meterHigh + toll);
     var taxiPerLow = rUp1000(taxiLow / party);
     var taxiPerHigh = rUp1000(taxiHigh / party);
     var taxiTotalMin = 5 + d.taxiMin;
@@ -432,7 +432,7 @@
         (r.expCatchable ? 'Express is still running too (last ' + fmt(A.lastExp) + ', ₩13,000).' : 'The Express has finished for the night (last ' + fmt(A.lastExp) + ').'));
     } else if (r.arexStatus === 'dmc') {
       box = statusBox('warn', 'Only the ' + fmt(A.lastDmc) + ' train to Digital Media City remains',
-        'It stops four stations short of Seoul Station. From DMC a taxi to central Seoul is ≈₩15,000–₩25,000 (15–20 min) — usually slower and dearer than the night bus.');
+        'It stops three stops short of Seoul Station (Hongik Univ. · Gongdeok · Seoul Station). From DMC a taxi to central Seoul is ≈₩15,000–₩25,000 (15–20 min) — usually slower and dearer than the night bus.');
     } else if (r.arexStatus === 'waiting') {
       box = statusBox('warn', 'First train at ' + fmt(r.firstAllAbs) + ' — in ' + humanWait(r.waitFirst),
         'All-stop from ' + term + ' at ' + fmt(r.firstAllAbs) + ', Express at ' + fmt(r.firstExpAbs) + ' (₩13,000). T1 first: 05:14 all-stop · 05:24 Express. T2 first: 05:08 · 05:16.');
@@ -539,7 +539,7 @@
         '<li><span>Night surcharge</span><span>' + r.nf.label + '</span></li>' +
         '<li><span>Toll — Yeongjong Bridge / Airport Expressway</span><span>₩3,200 (Incheon Bridge ₩2,000)</span></li>' +
         '<li><span>Estimated total</span><span>' + won(r.taxiLow) + '–' + won(r.taxiHigh) + '</span></li>' +
-        '<li><span>Per person, split ' + r.party + ' way' + (r.party > 1 ? 's' : '') + '</span><span>' + won(r.taxiPerLow) + '–' + won(r.taxiPerHigh) + '</span></li>' +
+        '<li><span>Per person (party of ' + r.party + ')</span><span>' + won(r.taxiPerLow) + '–' + won(r.taxiPerHigh) + '</span></li>' +
         '<li><span>Travel time</span><span>≈' + d.taxiMin + ' min · ' + d.taxiKm + ' km</span></li>' +
         '<li><span>International Taxi flat — zone ' + d.zone + ' (' + ZONES[d.zone] + ')</span><span>' + won(d.intl) + ' · tolls included · day or night</span></li>' +
         '<li><span>Deluxe / large taxi</span><span>₩7,000 base (3 km) · +20% 22:00–04:00 · International deluxe ' + won(d.intlDeluxe) + '</span></li>' +
@@ -550,7 +550,7 @@
   function renderPhrases(r) {
     var d = r.d, b = r.b, n = r.party, stop = r.stop;
 
-    var busKo = b.name + ' ' + stop.ko + '행 승차권 ' + NUM_KO[n] + '장 주세요.';
+    var busKo = b.name + ' ' + stop.ko + '행 승차권 ' + NUM_KO[n] + ' 장 주세요.';
     var busRom = b.name + ' ' + stop.rom + '-haeng seung-cha-gwon ' + NUM_ROM[n] + ' jang ju-se-yo.';
     var busEn = '“' + NUM_EN[n] + ' ticket' + (n > 1 ? 's' : '') + ' for ' + b.name + ' to ' + stop.name + ', please.”';
 

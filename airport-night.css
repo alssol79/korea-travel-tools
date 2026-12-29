@@ -113,8 +113,24 @@
 
 /* ---------- Result stats tweak ---------- */
 
+.hero-result .pill.soft {
+  background: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
 .result-stats .value.compact {
   font-size: 1.05rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  .result-stats .value.compact {
+    font-size: 0.94rem;
+  }
 }
 
 /* ---------- Status box inside options ---------- */
