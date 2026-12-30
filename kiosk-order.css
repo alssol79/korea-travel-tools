@@ -409,6 +409,15 @@
 
 /* ---------- Big "show to staff" overlay ---------- */
 
+/* while Show big is open, hide everything else on <body> (including AdSense anchor ads) */
+body.big-open > *:not(.big-overlay) {
+  visibility: hidden !important;
+}
+
+body.big-open .big-overlay {
+  visibility: visible !important;
+}
+
 .big-overlay {
   position: fixed;
   inset: 0;

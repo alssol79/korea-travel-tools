@@ -37,10 +37,10 @@
   };
 
   var QTY = {
-    1: { ko: '한 잔', rom: 'han jan', en: 'One' },
-    2: { ko: '두 잔', rom: 'du jan',  en: 'Two' },
-    3: { ko: '세 잔', rom: 'se jan',  en: 'Three' },
-    4: { ko: '네 잔', rom: 'ne jan',  en: 'Four' }
+    1: { ko: '한\u00A0잔', rom: 'han jan', en: 'One' },
+    2: { ko: '두\u00A0잔', rom: 'du jan',  en: 'Two' },
+    3: { ko: '세\u00A0잔', rom: 'se jan',  en: 'Three' },
+    4: { ko: '네\u00A0잔', rom: 'ne jan',  en: 'Four' }
   };
 
   var OPTS = {
@@ -157,12 +157,14 @@
     $('bigRom').textContent = rom;
     $('bigEn').textContent = en;
     $('bigOverlay').hidden = false;
+    document.body.classList.add('big-open');
     document.body.style.overflow = 'hidden';
     $('bigClose').focus();
   }
 
   function closeBig() {
     $('bigOverlay').hidden = true;
+    document.body.classList.remove('big-open');
     document.body.style.overflow = '';
   }
 
