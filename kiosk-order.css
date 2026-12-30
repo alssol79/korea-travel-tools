@@ -1,0 +1,625 @@
+/* Korea Travel Tools — Korean Kiosk & Café Order Translator Card (2026)
+   Page-specific styles layered on styles.css */
+
+/* ---------- Hero ---------- */
+
+.ko-hero {
+  padding: 46px 0 18px;
+  text-align: center;
+}
+
+.ko-hero h1 {
+  margin: 0 auto 12px;
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 4.8vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  max-width: 15em;
+  text-wrap: balance;
+}
+
+.ko-hero h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.ko-hero .hero-lead {
+  max-width: 48em;
+}
+
+/* ---------- Workspace ---------- */
+
+.ko-workspace {
+  padding: 8px 0 10px;
+}
+
+.ko-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 22px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .ko-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ko-grid .inputs-card {
+    position: static;
+  }
+}
+
+/* ---------- Order builder controls ---------- */
+
+.quick-drinks .chip {
+  padding: 6px 10px;
+  font-size: 0.74rem;
+}
+
+.qty-chips .chip {
+  min-width: 44px;
+  padding: 7px 13px;
+  font-size: 0.84rem;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  padding: 8px 10px;
+  cursor: pointer;
+  min-width: 0;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.check:hover {
+  border-color: var(--accent);
+}
+
+.check input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: var(--accent);
+  flex: none;
+}
+
+.check span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  line-height: 1.3;
+  min-width: 0;
+}
+
+.check span small {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.check:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.seg input:disabled + span {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.seg label:has(input:disabled) {
+  cursor: not-allowed;
+}
+
+@media (max-width: 400px) {
+  .checks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Order result (dark card) ---------- */
+
+.order-result .pill.soft {
+  background: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.order-en {
+  margin: 14px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.order-ko {
+  margin: 10px 0 0;
+  font-size: clamp(1.55rem, 4.2vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  color: #fff;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+.order-rom {
+  margin: 10px 0 0;
+  font-size: 0.86rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.5;
+}
+
+.order-result .phrase-actions {
+  margin-top: 16px;
+}
+
+.order-result .copy-btn {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--gold-ink);
+}
+
+.order-result .copy-btn:hover {
+  background: #f6d47e;
+}
+
+.order-result .show-btn {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #fff;
+}
+
+.order-result .show-btn:hover {
+  background: #fff;
+  color: var(--accent-ink);
+}
+
+/* ---------- Kiosk button mini list ---------- */
+
+.word-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.word-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #faf7f0;
+  padding: 8px 11px;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  min-width: 0;
+}
+
+.word-list li strong {
+  color: var(--accent-ink);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.word-list li span {
+  color: var(--muted);
+  text-align: right;
+  font-weight: 600;
+}
+
+@media (max-width: 400px) {
+  .word-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Phrase card (shared with airport-night) ---------- */
+
+.phrase-card {
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(180deg, #ffffff 0%, #f3faf7 100%);
+}
+
+.phrase-block + .phrase-block {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+
+.phrase-who {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.phrase-ko {
+  margin: 8px 0 4px;
+  font-size: clamp(1.2rem, 3.1vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: var(--accent-ink);
+  word-break: keep-all;
+}
+
+.phrase-rom {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.phrase-en {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+}
+
+.phrase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-top: 12px;
+}
+
+.copy-btn {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 38px;
+  transition: background 0.15s ease;
+}
+
+.copy-btn:hover {
+  background: var(--accent-2);
+}
+
+.show-btn {
+  border: 1px solid var(--accent);
+  background: #fff;
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 38px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.show-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Phrase library ---------- */
+
+.phrase-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 6px;
+}
+
+.phrase-filter .chip {
+  padding: 7px 13px;
+  font-size: 0.8rem;
+  min-height: 36px;
+}
+
+.phrase-count {
+  margin: 0 0 14px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.ph-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ph-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 15px 17px 13px;
+  box-shadow: var(--shadow-soft);
+  min-width: 0;
+}
+
+.ph-what {
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.ph-ko {
+  margin: 7px 0 3px;
+  font-size: 1.22rem;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--accent-ink);
+  word-break: keep-all;
+}
+
+.ph-rom {
+  margin: 0;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.ph-en {
+  margin: 6px 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.ph-card .phrase-actions {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+@media (max-width: 640px) {
+  .ph-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ph-ko {
+    font-size: 1.12rem;
+  }
+}
+
+/* ---------- Big "show to staff" overlay ---------- */
+
+.big-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  background: #0a1f1b;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+}
+
+.big-inner {
+  width: min(920px, 100%);
+  text-align: center;
+}
+
+.big-kicker {
+  margin: 0 0 14px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.big-ko {
+  margin: 0;
+  font-size: clamp(2.1rem, 8vw, 5rem);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: #fff;
+  word-break: keep-all;
+}
+
+.big-rom {
+  margin: 18px 0 0;
+  font-size: clamp(0.95rem, 2.6vw, 1.3rem);
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.big-en {
+  margin: 8px 0 0;
+  font-size: clamp(0.95rem, 2.6vw, 1.2rem);
+  font-weight: 600;
+  color: #f7e7b8;
+}
+
+.big-close {
+  margin-top: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  color: #fff;
+  border-radius: 999px;
+  padding: 12px 26px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------- Mobile: unwrap option card rows ---------- */
+
+@media (max-width: 640px) {
+  .ko-workspace .option {
+    padding: 15px 14px 13px;
+  }
+  .ko-workspace .option-head {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .ko-workspace .option-name h3,
+  .ko-workspace .option-sub,
+  .ko-workspace .option-alt {
+    overflow-wrap: anywhere;
+  }
+  .ko-workspace .phrase-ko {
+    font-size: 1.12rem;
+  }
+}
+
+/* ---------- Content tables ---------- */
+
+.refund-table.ko-table th,
+.refund-table.ko-table td {
+  text-align: left;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.refund-table.ko-table td:first-child {
+  font-weight: 800;
+  color: var(--accent-ink);
+  white-space: nowrap;
+}
+
+.refund-table.ko-table td.ko-nowrap {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .table-card > summary {
+    flex-wrap: wrap;
+    padding: 14px 16px;
+    font-size: 0.88rem;
+    gap: 4px 10px;
+  }
+  .table-card > summary > span:first-child {
+    flex: 1 1 200px;
+    min-width: 0;
+  }
+  .table-card > summary .sum-sub {
+    display: block;
+    white-space: normal;
+  }
+  .table-card .table-foot {
+    padding: 12px 16px 14px;
+  }
+  .refund-table.ko-table {
+    min-width: 560px;
+    font-size: 0.76rem;
+  }
+  .refund-table.ko-table th,
+  .refund-table.ko-table td {
+    padding: 8px 8px;
+  }
+  .refund-table.ko-table td:first-child {
+    white-space: normal;
+  }
+}
+
+/* ---------- Checklists, callouts ---------- */
+
+.check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.check-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  box-shadow: var(--shadow-soft);
+}
+
+.check-list li .num {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+}
+
+.check-list li strong {
+  color: var(--ink);
+}
+
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid rgba(14, 92, 80, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: 14px 0;
+}
+
+.callout.warn {
+  background: var(--warn-soft);
+  border-color: var(--warn-line);
+  color: var(--warn);
+}
+
+.callout strong {
+  color: var(--ink);
+}
+
+.callout.warn strong {
+  color: var(--warn);
+}
+
+/* mobile header: keep the brand name clear of the guide CTA at ~390px */
+@media (max-width: 520px) {
+  .site-header .header-inner { gap: 8px; }
+  .site-header .brand-name { font-size: 0.82rem; }
+  .site-header .site-nav { gap: 2px; }
+  .site-header .site-nav a { padding: 6px 8px; font-size: 0.76rem; }
+  .site-header .site-nav a.nav-cta { padding: 6px 8px; font-size: 0.72rem; }
+}
+
+@media (max-width: 380px) {
+  .phrase-actions .copy-btn,
+  .phrase-actions .show-btn {
+    flex: 1 1 auto;
+  }
+}
