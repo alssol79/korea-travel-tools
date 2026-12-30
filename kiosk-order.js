@@ -159,13 +159,32 @@
     $('bigOverlay').hidden = false;
     document.body.classList.add('big-open');
     document.body.style.overflow = 'hidden';
+    hideAds(true);
     $('bigClose').focus();
+  }
+
+  /* AdSense anchor ads set visibility: visible !important on their own iframes,
+     so hide the whole ad unit inline while the full-screen card is open. */
+  function hideAds(hide) {
+    var units = document.querySelectorAll('ins.adsbygoogle');
+    for (var i = 0; i < units.length; i++) {
+      if (hide) {
+        units[i].setAttribute('data-big-display', units[i].style.getPropertyValue('display'));
+        units[i].style.setProperty('display', 'none', 'important');
+      } else {
+        var prev = units[i].getAttribute('data-big-display') || '';
+        units[i].style.removeProperty('display');
+        if (prev) units[i].style.display = prev;
+        units[i].removeAttribute('data-big-display');
+      }
+    }
   }
 
   function closeBig() {
     $('bigOverlay').hidden = true;
     document.body.classList.remove('big-open');
     document.body.style.overflow = '';
+    hideAds(false);
   }
 
   function copyText(text, btn) {
