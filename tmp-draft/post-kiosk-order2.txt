@@ -1,0 +1,369 @@
+<style>
+@media (max-width:640px){
+  table.kin-table{min-width:0!important;font-size:13.5px!important}
+  table.kin-table th,table.kin-table td{padding:8px 8px!important}
+  table.kin-table th{font-size:11.5px!important}
+  .kin-tldr{padding:15px 16px!important}
+  .kin-toc{padding:14px 16px 12px!important}
+  .kin-callout{padding:12px 14px!important;font-size:15px!important}
+  .kin-checklist li{font-size:15px!important}
+  table.kin-table td:first-child,table.kin-table th:first-child{min-width:88px}
+}
+</style>
+
+<p class="kin-updated">Last updated: December 30, 2026 · English-kiosk support, foreign-card rules and convenience-store self-checkout checked against CU, GS25, 7-Eleven, Hyundai Card, VISITKOREA and the Ministry of Health and Welfare (2026)</p>
+
+<p>You walk into a Korean café, and nobody is at the counter. There's a tall black touchscreen, a menu of photos in Korean, and a queue behind you. In a fast-food place the kiosk is the only way to order. In a convenience store the self-checkout has replaced the till at busy hours.</p>
+
+<p>It looks intimidating for exactly ten seconds. Then you find the small <strong>English</strong> button in the corner, and the whole thing turns out to be the same six questions every time: <strong>here or to go, pick your item, answer the pop-up, order, pay, wait for your number</strong>.</p>
+
+<p>This is the 2026 guide: where the English button hides at each chain, the exact Korean on the screen and what it means, how to pay with a foreign Visa or Mastercard when the machine says no, and the Korean sentences to show a staff member when the screen is Korean-only.</p>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNIMkoiCTgbRDmGuTqTwSIx0U2ine5fFgP4IiOmWGvLXE5R10atrn31FBhC4sqGPF97yA2rkJ-vppGJLVjfX942ckHBEK-3-rrAITd8iHeTcrdnIwCAaqI-qnovPygqVr2chvcJPgqhhp3feXkxUoDEtZYC7zsTO9tr8H93AipHPN-R5IHfkBYZHe3hBo/s1344/kiosk-order-cover.png" alt="A traveller tapping the English menu on a tall black Korean café self-order kiosk with a row of language flags along the bottom of the screen" width="1344" height="756" />
+<figcaption>Almost every Korean café kiosk puts the language buttons along the bottom of the first screen — tap English before you touch the menu.</figcaption>
+</figure>
+
+<div class="kin-tldr">
+<p class="kin-tldr-title">TL;DR — Quick Answer</p>
+<ul>
+<li><strong>English button first.</strong> Look for <strong>English</strong>, a flag, or a globe icon on the <strong>first screen</strong> — McDonald's, Burger King and Lotteria always have one, and most Mega MGC, Paik's, Ediya and A Twosome Place kiosks do too. <strong>CU self-checkouts have English at every store.</strong> Small independent shops often stay Korean-only.</li>
+<li><strong>Then it's always the same flow:</strong> 매장 (for here) or 포장 (to go) → pick items by photo → answer the pop-up → <strong>주문하기</strong> (order) → <strong>카드</strong> (card) → insert your card <strong>chip-first and leave it in</strong> until 결제 완료. If it asks about installments, press <strong>일시불</strong> (pay in full).</li>
+<li><strong>Foreign card declined?</strong> Don't fight the machine. Korean kiosks at independent shops often only accept Korean-issued cards. Insert the chip once more, check your banking app for a fraud alert, try a second card, then take it to the counter — the staffed terminal is usually a different system that works. Most kiosks take <strong>no cash</strong>.</li>
+</ul>
+</div>
+
+<nav class="kin-toc" aria-label="Table of contents">
+<p class="kin-toc-title">Table of Contents</p>
+<ol>
+<li><a href="#answer">The 30-second answer: what a Korean kiosk will ask you</a></li>
+<li><a href="#english">Where the English button is — and which chains have it</a></li>
+<li><a href="#sequence">The kiosk sequence, step by step</a></li>
+<li><a href="#cafe">Café kiosks: Mega MGC, Compose, Paik's, Ediya, Twosome</a></li>
+<li><a href="#fastfood">Fast-food kiosks: McDonald's, Burger King, Lotteria</a></li>
+<li><a href="#convenience">Convenience-store self-checkout: CU, GS25, 7-Eleven</a></li>
+<li><a href="#foreigncard">Paying with a foreign Visa or Mastercard: what actually works</a></li>
+<li><a href="#declined">When the kiosk declines your card: read the error, then do this</a></li>
+<li><a href="#koreanonly">If the screen is Korean only: a survival kit</a></li>
+<li><a href="#phrases">Korean phrases to show the staff (free order card)</a></li>
+<li><a href="#unmanned">Unmanned stores: when there is nobody to help</a></li>
+<li><a href="#mistakes">Five mistakes visitors make at Korean kiosks</a></li>
+<li><a href="#checklist">Quick checklist before your first kiosk</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<h2 id="answer">1. The 30-second answer: what a Korean kiosk will ask you</h2>
+
+<p>Machines differ from shop to shop, but the questions come in the same order at almost every Korean café, fast-food restaurant and convenience store. Learn this flow once and you can order anywhere in the country without reading a word of Korean.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Screen</th><th>Korean you'll see</th><th>What to tap</th></tr></thead>
+<tbody>
+<tr><td>Language</td><td><strong>English</strong> · 한국어 · 中文 · 日本語 (flags or a globe)</td><td>Tap <strong>English</strong> before anything else</td></tr>
+<tr><td>Here or to go</td><td><strong>매장</strong> (mae-jang) · <strong>포장</strong> (po-jang)</td><td>매장 = eat in · 포장 = take out</td></tr>
+<tr><td>Menu</td><td>카테고리 tabs, item photos, prices in 원</td><td>Tap the photo of what you want</td></tr>
+<tr><td>Options pop-up</td><td><strong>필수</strong> (pil-su) = required · HOT / ICE · 사이즈 (size)</td><td>Answer every 필수 choice, then tap <strong>담기</strong> (add)</td></tr>
+<tr><td>Order summary</td><td><strong>주문내역</strong> · ＋ − ×</td><td>Check the quantity, then <strong>주문하기</strong> (order)</td></tr>
+<tr><td>Points</td><td><strong>적립</strong> (jeong-nip)</td><td>Tap <strong>아니오</strong> (no) — it wants a Korean phone number</td></tr>
+<tr><td>Payment</td><td><strong>카드</strong> (card) · 간편결제 (Korean wallet apps) · <strong>일시불</strong></td><td>카드 → insert your chip card → 일시불 if asked</td></tr>
+<tr><td>Done</td><td><strong>결제 완료</strong> · 주문번호 (order number)</td><td>Take the slip and watch the pickup screen</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kin-callout tip"><strong>Free tool: Korean Kiosk &amp; Café Order Card →</strong> <a href="https://tools.alssol79.com/kiosk-order.html" target="_blank" rel="noopener">tools.alssol79.com/kiosk-order.html</a> — build the Korean sentence for your order (drink, hot or iced, size, how many, options, here or to go), then tap <strong>Show big</strong> to fill your phone screen with the Korean for the staff. It also has 47 copy-and-show phrases and the kiosk screen words translated. Free, no sign-up.</div>
+
+<h2 id="english">2. Where the English button is — and which chains have it</h2>
+
+<p>The language switch is almost always on the <strong>very first screen</strong> — a row of small buttons along the bottom (<strong>한국어 · English · 中文 · 日本語</strong>), a flag icon, or a globe in a top corner. If you've already tapped into a menu, press <strong>취소</strong> or <strong>뒤로</strong> (cancel / back) until you reach the start: on some kiosks changing the language later clears your cart.</p>
+
+<p>One catch: English mode doesn't guarantee an English menu. A shop has to type in each item's English name, so anything it skipped stays in Korean — the photos and prices still tell you what you need. Big chains and tourist areas are the safest bet.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Chain</th><th>English on the kiosk?</th><th>What else to know</th></tr></thead>
+<tbody>
+<tr><td><strong>McDonald's</strong></td><td>Yes — language button on the first screen</td><td>Sets are called “Meal”, single items “Single”. Korea also has an English menu on its website.</td></tr>
+<tr><td><strong>Burger King</strong></td><td>Yes — English tab in the language row at the bottom</td><td>Kiosks take <strong>no cash</strong> (card and e-payment only); the card terminal's approval pop-up stays in Korean.</td></tr>
+<tr><td><strong>Lotteria</strong></td><td>Yes — six languages including English on the first screen</td><td>Pick the language before ordering — switching later can clear the cart.</td></tr>
+<tr><td><strong>Mega MGC Coffee</strong></td><td>Yes at most branches — slim portrait kiosk, English toggle at the top</td><td>Size buttons sit at the top and the default is often the larger size. Some branches stay Korean-only.</td></tr>
+<tr><td><strong>Compose Coffee</strong></td><td>Mixed — some kiosks have English, some don't</td><td>Apple Pay does <strong>not</strong> work at Compose kiosks — pay at the counter.</td></tr>
+<tr><td><strong>Paik's Coffee (빽다방)</strong></td><td>Often — English toggle on the kiosk</td><td>Apple Pay works at the counter and at some kiosks.</td></tr>
+<tr><td><strong>Ediya Coffee</strong></td><td>Varies by branch — kiosk or staffed counter</td><td>Apple Pay at the counter; some kiosks accept it.</td></tr>
+<tr><td><strong>A Twosome Place</strong></td><td>Many branches have a kiosk with English; some are counter-only</td><td>Apple Pay at the counter; some kiosks accept it.</td></tr>
+<tr><td><strong>Starbucks Korea</strong></td><td>Staffed counter — order with the barista</td><td>Drinks have English names on the menu; point at the board if you like.</td></tr>
+<tr><td><strong>CU</strong></td><td><strong>Self-checkout in English, Chinese and Japanese at every store</strong></td><td>AI interpreter in 38 languages at about 70 tourist-area stores; a staffed till is always there too.</td></tr>
+<tr><td><strong>GS25</strong></td><td>Self-checkout at many branches — languages vary by machine; staffed counter always</td><td>English product signs at about 1,000 tourist-heavy stores; currency-exchange kiosks at some.</td></tr>
+<tr><td><strong>7-Eleven</strong></td><td>Mostly staffed counter; self-checkout at some stores</td><td>Taiwan's LINE Pay accepted since April 2026; English, Chinese and Japanese voice guidance being added.</td></tr>
+<tr><td><strong>Independent restaurants &amp; snack shops</strong></td><td>Usually Korean only</td><td>Use Papago's camera, tap the photos, or press 직원 호출 (call staff).</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>This isn't for lack of rules. From <strong>28 January 2026</strong>, Korea's barrier-free kiosk rules apply to every business that runs a kiosk: voice guidance for on-screen information, controls within reach of wheelchair users, and a staff-call button or contact number. But those rules are about disability and age access — <strong>not English menus</strong>. So expect big chains and tourist areas to keep adding English, while a neighbourhood snack shop may never do it.</p>
+
+<h2 id="sequence">3. The kiosk sequence, step by step</h2>
+
+<ol>
+<li><strong>Tap the screen and find the language button.</strong> It is usually on the first screen — bottom row, flag, or globe. Do this before anything else.</li>
+<li><strong>Answer 매장 (for here) or 포장 (to go).</strong> In a café, “for here” gets a reusable cup and “to go” a paper cup with a lid; some cafés charge a little less for take-out. In a fast-food place, “for here” means a tray and a table — if you're staying, don't pick 포장.</li>
+<li><strong>Pick items by photo.</strong> Categories run along the top or side. Tap the picture of what you want.</li>
+<li><strong>Work through the pop-up.</strong> Anything marked <strong>필수</strong> (required) must be chosen to add the item: set or single, side, drink, HOT or ICE, size. Then tap <strong>담기</strong> (add to basket).</li>
+<li><strong>Check the order summary.</strong> Use − and + to change quantity and × to remove. Then tap <strong>주문하기</strong> (order).</li>
+<li><strong>Skip points, then pay.</strong> If a loyalty screen (적립) asks for a phone number, tap <strong>아니오</strong> (no). On the payment screen press <strong>카드</strong> (card) — not 간편결제, which is for Korean wallet apps.</li>
+<li><strong>Insert your card chip-first and leave it in.</strong> Don't pull it out until the screen says <strong>결제 완료</strong> (payment complete) or 결제가 완료되었습니다. If it asks about installments, press <strong>일시불</strong> (pay in full).</li>
+<li><strong>Take the slip and watch the pickup screen.</strong> Your order number (주문번호) is shown or called — Korean names are not used. Some cafés hand you a buzzer instead; keep it until it vibrates.</li>
+</ol>
+
+<div class="kin-callout"><strong>English screen, Korean card terminal.</strong> On many kiosks everything switches to English except the little approval window from the card company, which often stays Korean. You don't need to read it: the slip printing and the kiosk returning to its start screen mean the payment went through. If the screen shows <strong>결제 완료</strong>, you're done.</div>
+
+<figure class="kin-figure">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidOXDzmYPHT5Kuz5sgPfr7N9oBYR5UcON6jM_OYANM_p6xSt9YH_wvaNfNFVOYDHYCKv6rNnUQyxAPY-VQzKclesUwdUYwWwefS8m5HuYnxs3kuRfd3dysl13DS9ufZIv5NRFlNtUWnKd16S32V3LmwDcgm4q32pYTpRlRIfqXLgoCXuHQYfu0uZtsDQg/s1344/kiosk-order-pay.png" alt="A hand inserting a credit card chip-first into the card reader below a Korean self-order kiosk screen while a paper order slip prints" width="1344" height="756" />
+<figcaption>The card reader sits under the screen. Push the chip end in and leave it there — pulling the card out early can cancel the payment.</figcaption>
+</figure>
+
+<h2 id="cafe">4. Café kiosks: Mega MGC, Compose, Paik's, Ediya, Twosome</h2>
+
+<p><strong>Mega MGC Coffee, Compose Coffee and Paik's Coffee</strong> are kiosk-first almost everywhere — a slim portrait screen just inside the door, with the card reader attached. <strong>Ediya</strong> mixes kiosk and staffed counter by branch; <strong>A Twosome Place</strong> usually has a kiosk too, while <strong>Starbucks Korea</strong> takes orders at the counter with the barista.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Step</th><th>Korean on screen</th><th>Say it</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Order type</td><td>매장 · 포장</td><td>mae-jang · po-jang</td><td>Here · to go</td></tr>
+<tr><td>Drink</td><td>커피 · 디카페인 · 신메뉴</td><td>keo-pi · di-ka-pe-in · sin-me-nyu</td><td>Coffee · decaf · new items</td></tr>
+<tr><td>Temperature</td><td>HOT · ICE</td><td>—</td><td>Often separate items, and iced can cost ₩500–₩1,000 more</td></tr>
+<tr><td>Size</td><td>기본 · 라지</td><td>gi-bon · la-ji</td><td>Regular · large (on Mega and Compose the size buttons sit at the top, default often large)</td></tr>
+<tr><td>Options</td><td>샷 추가 · 얼음 적게 · 덜 달게</td><td>syat chu-ga · eo-reum jeok-ge · deol dal-ge</td><td>Extra shot · less ice · less sweet</td></tr>
+<tr><td>Add to cart</td><td>담기</td><td>dam-gi</td><td>Add to basket</td></tr>
+<tr><td>Order</td><td>주문하기</td><td>ju-mun-ha-gi</td><td>Order</td></tr>
+<tr><td>Pay</td><td>결제하기 · 카드</td><td>gyeol-je-ha-gi · ka-deu</td><td>Pay · card</td></tr>
+<tr><td>Points</td><td>적립 → 아니오</td><td>jeong-nip · a-ni-o</td><td>Collect stamps → no</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Card, not cash.</strong> At Mega, Compose and Paik's the kiosk takes cards and payment apps; cash is handled at the counter. Your foreign Visa or Mastercard usually works — press 카드 and insert the chip. T-money is not a way to pay for coffee at these chains.</p>
+
+<p><strong>Skip the stamp app.</strong> Mega, Compose and Ediya all run stamp or point apps — ten drinks, one free — but most need a Korean app-store account. For a short trip it isn't worth it: just order at the kiosk.</p>
+
+<p><strong>Choose 매장 only if you'll sit down.</strong> Korean cafés serve “for here” drinks in a ceramic or reusable cup, because single-use plastic cups are not allowed for dine-in (the rule has been in force since April 2022). “To go” drinks come in a paper cup with a lid. If you pick 포장 and then sit at a table, the staff may ask you to move — some cafés also refuse to let a to-go order use the seats.</p>
+
+<h2 id="fastfood">5. Fast-food kiosks: McDonald's, Burger King, Lotteria</h2>
+
+<p>The three big burger chains all have full English on their self-order kiosks, and all three follow the same flow. Order, pay, take a numbered slip, and watch the screen above the pickup counter.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Chain</th><th>How English works</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td><strong>McDonald's</strong></td><td>Language selection on the first screen — tap English and the whole screen switches</td><td>“Meal” = burger + fries + drink; “Single” = the item alone. Some stores offer table service.</td></tr>
+<tr><td><strong>Burger King</strong></td><td>Bottom language row: 한국어 · English · 中文 · 日本語</td><td>The very first screen is an ad with two big Korean buttons — 매장식사 (dine in) and 포장주문 (take out). The kiosk takes <strong>no cash</strong>.</td></tr>
+<tr><td><strong>Lotteria</strong></td><td>Six languages including English on the first screen</td><td>Choose the language first — switching later may empty your cart.</td></tr>
+<tr><td><strong>Mom's Touch · No Brand Burger</strong></td><td>Varies by store and machine</td><td>No English? Press <strong>직원 호출</strong> (call staff) or use a camera translation app.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Burger King's payment screen has eight buttons, and only a few are for you. Press <strong>Credit Card (신용카드)</strong> for a Visa, Mastercard, Amex or JCB chip card — or <strong>Apple Pay</strong> where the kiosk has a contactless reader. Skip <strong>Payco</strong>, Kakao Pay, Naver Pay and the coupon buttons: they need a Korean phone number or account. The kiosk's own prepaid-card button is only for cards bought in Korea.</p>
+
+<div class="kin-callout warn"><strong>If your card fails twice at a fast-food kiosk, stop.</strong> Don't keep inserting the same card — a declined attempt can still leave a pending hold. Tap <strong>직원 호출</strong> (call staff) or take the card to the counter. The counter also takes cash.</div>
+
+<h2 id="convenience">6. Convenience-store self-checkout: CU, GS25, 7-Eleven</h2>
+
+<p>Korea's convenience stores — CU, GS25, 7-Eleven and emart24 — have become a tourist attraction in their own right, and all three major chains have spent 2026 making them easier for foreign visitors. The self-checkout (셀프계산대) sits beside the staffed till; in some unmanned stores it is the only way to pay.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Chain</th><th>English at self-checkout</th><th>2026 extras for visitors</th></tr></thead>
+<tbody>
+<tr><td><strong>CU</strong></td><td><strong>English, Chinese and Japanese modes at every store</strong></td><td>AI interpreter in 38 languages at about 70 stores (Myeongdong, Hongdae and other hubs); currency-exchange kiosks at some; K-food stores such as the Myeongdong Station branch.</td></tr>
+<tr><td><strong>GS25</strong></td><td>Self-checkout at many branches — languages vary by machine; staffed counter always available</td><td>English on product signs at about 1,000 tourist-heavy stores; currency exchange for 15 currencies at some; K-Station souvenir shelves at about 200 stores.</td></tr>
+<tr><td><strong>7-Eleven</strong></td><td>Mostly staffed counter; self-checkout at some stores</td><td>Taiwan's LINE Pay accepted since April 2026; English, Chinese and Japanese voice guidance being added to the till system.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>The self-checkout, step by step:</strong></p>
+<ol>
+<li><strong>Tap the screen and pick English.</strong> On CU it's offered at every store; on GS25 look for a flag or globe on the start screen.</li>
+<li><strong>Scan each item.</strong> Pass the barcode across the red laser window at the bottom of the machine, or lay the item flat on the glass scanner beside the screen. Each beep adds it to the list.</li>
+<li><strong>Answer the bag question.</strong> <strong>봉투 필요하세요?</strong> means “Do you need a bag?” Tap <strong>필요 없음</strong> (not needed) or pick a bag size and pay for it.</li>
+<li><strong>Tap 결제하기 (pay) and choose card.</strong> Insert or tap your card and leave it until <strong>결제 완료</strong> (payment complete) appears.</li>
+<li><strong>Take your receipt</strong> if you want one, and take your card out.</li>
+</ol>
+
+<div class="kin-callout warn"><strong>Two things the self-checkout won't let you do.</strong> ① <strong>Alcohol and cigarettes</strong> need a staff age check — the machine pauses and waits for a staff member to walk over with your passport. In a fully unmanned store, age-restricted products can't be sold at all. ② <strong>T-money top-ups are cash only</strong> and done at the counter, not at the self-checkout.</div>
+
+<p><strong>Foreign cards work almost everywhere at the staffed till</strong>, for any amount — even a ₩1,100 bottle of water. Apple Pay is accepted at CU, GS25, 7-Eleven, emart24, Ministop, Storyway and C-Space24 (look for the wave-shaped contactless mark or the Apple Pay logo). Alipay and WeChat Pay work at many tourist-area branches, though not every store.</p>
+
+<h2 id="foreigncard">7. Paying with a foreign Visa or Mastercard: what actually works</h2>
+
+<p>Most café and fast-food kiosks are <strong>card-only</strong> — a sign reading <strong>카드 전용</strong> means exactly that, and there is no cash slot on the machine. The safest thing in your wallet is a physical Visa or Mastercard credit card, inserted chip-first.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>How you pay</th><th>At the kiosk</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td><strong>Visa / Mastercard credit card</strong></td><td>Usually works — the safest choice</td><td>Press 카드 / 신용카드, insert the chip end first and leave the card in until 결제 완료.</td></tr>
+<tr><td>Visa / Mastercard debit card (PIN)</td><td>Hit or miss</td><td>Some unattended machines ask for a PIN, others can't take one. Know your PIN; if the kiosk stalls, go to the counter.</td></tr>
+<tr><td>American Express</td><td>Accepted at many chains, not every shop</td><td>Carry a Visa or Mastercard as backup.</td></tr>
+<tr><td>JCB</td><td>Often accepted at big chains</td><td>Same — a second card from another network helps.</td></tr>
+<tr><td>UnionPay</td><td>Widely accepted</td><td>UnionPay debit cards need a PIN; use a credit card if you have one.</td></tr>
+<tr><td><strong>Apple Pay / Google Pay</strong></td><td>Only where the reader has NFC — varies by brand</td><td>Convenience stores: yes. Café kiosks: Compose, Gong Cha, The Coffee Bean, Pascucci — no (counter only); Mega, Paik's, Ediya, Twosome — some stores. Look for the wave mark.</td></tr>
+<tr><td><strong>WOWPASS</strong></td><td>Yes — insert the IC chip</td><td>A prepaid card for visitors that works wherever Korean cards do, including unmanned kiosks. Chip only, no tap.</td></tr>
+<tr><td>Alipay+ / WeChat Pay</td><td>Where the QR button appears</td><td>Common at convenience stores and big chains; Mega MGC Coffee accepts WeChat Pay and Alipay+.</td></tr>
+<tr><td>Cash</td><td>Usually no</td><td>Order and pay at the staffed counter.</td></tr>
+<tr><td>T-money</td><td>No at café and fast-food kiosks</td><td>A transit card — not a way to pay for coffee at a kiosk.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Why do some kiosks reject a perfectly good foreign card? Korea runs its own domestic card network: many kiosk terminals route payments through domestic payment processors and were never set up to ask a foreign bank. Whether a machine accepts overseas cards depends on the payment company behind it — and you usually only find out on the payment screen. No official figure exists for how many independent kiosks take foreign cards, so ignore percentages you see online.</p>
+
+<div class="kin-callout"><strong>Contactless is newer than you think.</strong> Korea adopted tap-to-pay late, so many card readers still only take a chip or a magnetic stripe. If tapping does nothing, insert the card. VISITKOREA's rule for contactless is simple: your card must support international contactless payments, and the reader must show the wave symbol and accept your card network. When in doubt, ask staff or use the chip.</div>
+
+<h2 id="declined">8. When the kiosk declines your card: read the error, then do this</h2>
+
+<p>A Korean kiosk usually tells you in one short line what went wrong. The message decides your next move — some failures mean “try the chip again”, others mean “this machine will never take your card, go to a person”.</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>Korean message</th><th>Literally</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>결제 실패</td><td>Payment failed</td><td>The machine gives no reason. Insert the chip once more; if it fails again, stop and pay at the counter.</td></tr>
+<tr><td>승인 거절</td><td>Approval declined</td><td>It reached your bank and your bank said no. Check your banking app for a fraud-check alert or text, approve it, retry once.</td></tr>
+<tr><td>사용할 수 없는 카드입니다</td><td>This card can't be used</td><td>The kiosk only knows Korean-issued cards. Another Visa won't help — go to the counter.</td></tr>
+<tr><td>비밀번호를 입력하세요</td><td>Enter your PIN</td><td>Type your card PIN on the keypad. No PIN, or the keypad won't accept it? Pay at the counter.</td></tr>
+<tr><td>할부 개월을 선택하세요</td><td>Choose installment months</td><td>Not an error — press <strong>일시불</strong> (pay in full).</td></tr>
+<tr><td>카드를 넣어 주세요</td><td>Insert your card</td><td>Chip end first, all the way in, and leave it there.</td></tr>
+<tr><td>카드를 빼 주세요</td><td>Remove your card</td><td>Approved — take your card and the slip.</td></tr>
+<tr><td>잔액이 부족합니다</td><td>Balance too low</td><td>WOWPASS or another prepaid card — top it up or pay another way.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>If your card is declined, work through this order — don't repeat the same attempt:</strong></p>
+<ol>
+<li><strong>Cancel and insert the chip once more</strong>, all the way in. Tapping only works on readers with contactless.</li>
+<li><strong>Open your banking app.</strong> Approve any fraud alert, read the decline reason, check that overseas payments are switched on.</li>
+<li><strong>Try a second card</strong> from a different network or bank.</li>
+<li><strong>Take it to the counter.</strong> The staffed terminal is often a completely different system, from a different company, and your card goes through in two seconds. Show this sentence: <strong lang="ko">카드가 안 돼요. 카운터에서 계산할 수 있을까요?</strong> (“My card isn't going through. Can I pay at the counter?”)</li>
+<li><strong>Pay cash, or call for help.</strong> 1330, Korea's travel helpline, is free and answers in English — dial 1330 in Korea, +82-2-1330 from abroad, daily 07:00–24:00, or chat via KakaoTalk, LINE, WhatsApp or the VISITKOREA website.</li>
+</ol>
+
+<div class="kin-callout warn"><strong>Two prompts that catch visitors:</strong> <strong>일시불</strong> (pay in full) — when a kiosk screen or a cashier asks, press or say it; foreign cards are charged in one payment anyway. And <strong>DCC</strong> — if a terminal offers to charge you in US dollars or your home currency, choose <strong>KRW (원화)</strong>. Paying in your home currency at the shop adds roughly 3–5%.</div>
+
+<p>Also check your banking app before re-trying: a declined attempt can still show as a pending hold, and if you think you were charged, contact your card issuer rather than tapping again.</p>
+
+<h2 id="koreanonly">9. If the screen is Korean only: a survival kit</h2>
+
+<p>Small independent restaurants, snack shops and a number of café branches never added English. You still have four ways through:</p>
+
+<ul>
+<li><strong>Camera translation.</strong> Point Papago's camera at the screen — its Korean menu reading is better than Google Lens. Google Translate's camera mode works too, and works offline if you download Korean.</li>
+<li><strong>Order by photo.</strong> The menu is almost entirely pictures and prices. If the shop is famous for one dish, the best-seller category is enough.</li>
+<li><strong>Press 직원 호출 (call staff).</strong> A corner button on the kiosk, or a call bell on the counter. Staff are used to being asked to take an order by hand.</li>
+<li><strong>Show a Korean sentence.</strong> Our <a href="https://tools.alssol79.com/kiosk-order.html">Korean Kiosk &amp; Café Order Card</a> fills your phone screen with the Korean in giant type — staff can read it from across the counter.</li>
+</ul>
+
+<p><strong>Don't block the queue while you translate.</strong> If you need time on a Korean-only screen, step aside, let the next person order, then come back — or order at the counter. Many kiosks reset to the start screen if left idle for a minute or two, which is normal.</p>
+
+<div class="kin-callout"><strong>What the 2026 kiosk law changed — and what it didn't.</strong> The barrier-free kiosk rule, fully in force on 28 January 2026, requires everyday businesses to install kiosks that meet accessibility standards: all on-screen information also given by voice, controls placed 40–122 cm above the floor for wheelchair users, and a staff-call button or help contact displayed. Small shops under 50 m², small businesses and table-order tablets can instead provide a call bell or staff helper. There's a fine of up to ₩30 million for ignoring it. It does <strong>not</strong> require English menus, so expect Korean-only screens to stay part of the landscape.</div>
+
+<h2 id="phrases">10. Korean phrases to show the staff (free order card)</h2>
+
+<p>You don't need to pronounce anything: show the screen. These are the sentences visitors use most, from the <a href="https://tools.alssol79.com/kiosk-order.html">free order card</a> (which has 47 of them with romanization and copy buttons):</p>
+
+<div class="kin-table-wrap">
+<table class="kin-table">
+<thead><tr><th>English</th><th>Korean</th><th>Say it</th></tr></thead>
+<tbody>
+<tr><td>For here, please</td><td>매장에서 마실게요.</td><td>Mae-jang-e-seo ma-sil-ge-yo.</td></tr>
+<tr><td>To go, please</td><td>포장해 주세요.</td><td>Po-jang-hae ju-se-yo.</td></tr>
+<tr><td>Less ice, please</td><td>얼음 적게 주세요.</td><td>Eo-reum jeok-ge ju-se-yo.</td></tr>
+<tr><td>Less sweet, please</td><td>덜 달게 해주세요.</td><td>Deol dal-ge hae-ju-se-yo.</td></tr>
+<tr><td>One of these, please (point at the menu)</td><td>이거 하나 주세요.</td><td>I-geo ha-na ju-se-yo.</td></tr>
+<tr><td>I'll pay by card</td><td>카드로 결제할게요.</td><td>Ka-deu-ro gyeol-je-hal-ge-yo.</td></tr>
+<tr><td>Pay in full, please</td><td>일시불이요.</td><td>Il-si-bul-i-yo.</td></tr>
+<tr><td>My card isn't going through. Can I pay at the counter?</td><td>카드가 안 돼요. 카운터에서 계산할 수 있을까요?</td><td>Ka-deu-ga an dwae-yo. Ka-un-teo-e-seo gye-san-hal su is-seul-kka-yo?</td></tr>
+<tr><td>Please charge me in Korean won</td><td>원화로 결제해 주세요.</td><td>Won-hwa-ro gyeol-je-hae ju-se-yo.</td></tr>
+<tr><td>Please call a staff member</td><td>직원 불러 주세요.</td><td>Jik-won bul-leo ju-se-yo.</td></tr>
+<tr><td>Do you have an English menu?</td><td>영어 메뉴 있어요?</td><td>Yeong-eo me-nyu it-seo-yo?</td></tr>
+<tr><td>I don't need a bag</td><td>봉투 필요 없어요.</td><td>Bong-tu pi-ryo eop-seo-yo.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>If you're paying for other things on the same trip, the <a href="https://en.alssol79.com/2026/12/seoul-transport-cards-tmoney-climate-card-wowpass-2026.html">T-money, Climate Card and WOWPASS guide</a> explains which card to carry and where WOWPASS can be topped up with a foreign card — the same WOWPASS card works at most unmanned kiosks. And if you're buying enough at Olive Young or a convenience store, check the <a href="https://en.alssol79.com/2026/12/olive-young-convenience-store-tax-refund-2026.html">instant tax refund rules</a> before you pay.</p>
+
+<h2 id="unmanned">11. Unmanned stores: when there is nobody to help</h2>
+
+<p>Korea has unmanned ice-cream shops, snack stores, stationery shops and laundries where the kiosk is the only way in and out. They are convenient — and they are where a declined card hurts most, because there is nobody to take your order at a counter.</p>
+
+<ul>
+<li><strong>Carry two cards on different networks</strong> (for example one Visa and one Mastercard) and a little cash for the shops that do take it.</li>
+<li><strong>A WOWPASS card</strong> works at unmanned kiosks by chip — a good backup when your home card fails.</li>
+<li><strong>If the machine loops or freezes,</strong> wait a full minute and look for a printed slip or order number before you pay again. That is how people end up charged twice.</li>
+<li><strong>Age-restricted products are not sold</strong> in fully unmanned stores — you need a staffed counter and your passport.</li>
+</ul>
+
+<h2 id="mistakes">12. Five mistakes visitors make at Korean kiosks</h2>
+
+<ol>
+<li><strong>Tapping instead of inserting.</strong> Most Korean readers still take a chip. If nothing happens, push the card in, chip end first, and leave it.</li>
+<li><strong>Pressing 간편결제 or a wallet button.</strong> Those are Korean apps (Kakao Pay, Naver Pay, Toss). For a foreign card, press <strong>카드 / 신용카드</strong>.</li>
+<li><strong>Choosing 포장 (to go) and then sitting down</strong> — or 매장 and then walking out with the tray cup. Pick the one that matches what you'll do.</li>
+<li><strong>Repeatedly retrying a declined card.</strong> After two failures the kiosk is telling you it can't read your card — go to the counter.</li>
+<li><strong>Looking for a cash slot.</strong> Many kiosks are card-only. 카드 전용 on the machine means card only; cash orders are taken at the counter.</li>
+</ol>
+
+<h2 id="checklist">13. Quick checklist before your first kiosk</h2>
+
+<ul class="kin-checklist">
+<li>Carry a <strong>physical Visa or Mastercard credit card</strong> (and a second card from another network).</li>
+<li>Turn on <strong>overseas payments</strong> in your banking app before you fly, and know your card PIN.</li>
+<li>Find the <strong>English button on the first screen</strong> before tapping the menu; if you're already in, press 취소 · 뒤로.</li>
+<li>Know the first question: <strong>매장 (here) or 포장 (to go)</strong>.</li>
+<li>If a pop-up is marked <strong>필수</strong>, answer it — otherwise the item won't add to the basket.</li>
+<li>On the payment screen press <strong>카드</strong>, then insert the chip and <strong>leave the card in</strong>.</li>
+<li>If asked about installments, press <strong>일시불</strong>; if offered your home currency, choose <strong>KRW</strong>.</li>
+<li>Declined? Insert once more → check your app → try your second card → <strong>pay at the counter</strong> (show the phrase card).</li>
+<li>Keep the slip — your <strong>order number</strong> (주문번호) is called on the pickup screen; names are not used.</li>
+<li>At a convenience-store self-checkout: scan → <strong>봉투 필요하세요?</strong> → 결제하기 → card. Alcohol, cigarettes and T-money top-ups go through the counter.</li>
+<li>Save the <a href="https://tools.alssol79.com/kiosk-order.html">Korean Kiosk &amp; Café Order Card</a> on your phone before you need it.</li>
+</ul>
+
+<h2 id="faq">14. FAQ</h2>
+
+<div class="kin-faq">
+<details><summary>Do Korean kiosks have English in 2026?</summary><p>Many big chains do. <strong>McDonald's, Burger King and Lotteria</strong> put an English button or tab on the first screen, and the kiosks at <strong>Mega MGC Coffee, Paik's Coffee, Ediya and A Twosome Place</strong> usually have an English toggle. <strong>CU</strong> convenience-store self-checkouts offer English, Chinese and Japanese at every store. Small independent restaurants and cafés are often Korean-only — use a camera translation app or ask a staff member.</p></details>
+<details><summary>Where is the English button on a Korean kiosk?</summary><p>On the <strong>first screen</strong> — a row of small buttons along the bottom (한국어 · English · 中文 · 日本語), a pair of flags, or a globe icon in a top corner. Tap it before touching the menu: on some kiosks switching language later clears your cart.</p></details>
+<details><summary>Can I use a foreign Visa or Mastercard at a Korean kiosk?</summary><p>Often, yes. Press <strong>카드 / 신용카드</strong>, insert the card chip end first and leave it in until <strong>결제 완료</strong> (payment complete) appears. Some kiosks, especially at independent shops, only accept Korean-issued cards. If your card fails twice, stop and pay at the staffed counter — its terminal is often a different system that accepts foreign cards.</p></details>
+<details><summary>Why was my foreign card declined at a Korean kiosk?</summary><p>Two usual reasons. The kiosk's terminal may only route Korean cards and show <strong>사용할 수 없는 카드입니다</strong> (“this card can't be used”) — another Visa won't help, so go to the counter. Or your own bank blocked the payment as unusual and sent a fraud-check alert: approve it in your banking app, then try once more. A kiosk that keeps declining the same card won't change its mind.</p></details>
+<details><summary>Can I pay with Apple Pay or Google Pay at a Korean kiosk?</summary><p>Only where the card reader supports contactless (NFC) and the brand has it switched on. Convenience stores such as <strong>CU and GS25</strong> accept it. At cafés it differs by brand: <strong>Compose Coffee, Gong Cha, The Coffee Bean and Pascucci</strong> cannot take Apple Pay at their kiosks (pay at the counter); <strong>Mega MGC Coffee, Paik's Coffee, Ediya and A Twosome Place</strong> work at some stores. Carry your physical card as a backup.</p></details>
+<details><summary>Can I pay cash at a Korean kiosk?</summary><p>Usually not. Most café and fast-food kiosks are card-only, and a sign reading <strong>카드 전용</strong> means card only. Burger King's kiosks, for example, take no cash. Order and pay at the staffed counter instead.</p></details>
+<details><summary>What does 일시불 mean?</summary><p><strong>일시불</strong> (il-si-bul) means “pay in full” — one payment instead of monthly installments (<strong>할부</strong>). A foreign card is charged in one payment anyway, so always choose 일시불 when a kiosk or cashier asks.</p></details>
+<details><summary>Does WOWPASS work at Korean kiosks?</summary><p>Yes. WOWPASS is a prepaid card for visitors that works wherever Korean cards are accepted, including unmanned kiosks — insert the IC chip (it is chip only, no tap). Top up with cash at a WOWPASS machine or with a foreign card in the app.</p></details>
+<details><summary>How do I use a convenience-store self-checkout in Korea?</summary><p>Tap the screen and choose English (CU has it at every store), scan each item's barcode, answer the bag question (<strong>봉투 필요하세요?</strong> — tap <strong>필요 없음</strong> if you don't need one), tap <strong>결제하기</strong> (pay) and pay by card. Alcohol and cigarettes need a staff age check, and T-money top-ups are cash only at the counter.</p></details>
+<details><summary>Do Korean kiosks have to offer English in 2026?</summary><p>No. The barrier-free kiosk rules fully in force from <strong>28 January 2026</strong> require voice guidance, reachable controls and a staff-call button for disabled and older users — not English menus. Big chains and tourist areas usually add English themselves; small shops may stay Korean-only.</p></details>
+</div>
+
+<h2>Sources &amp; further reading</h2>
+
+<ul class="kin-sources">
+<li>Korea Tourism Organization — VISITKOREA, “Just tap to pay: A Guide to Contactless Payment” (3 Dec 2026); 1330 Travel Helpline</li>
+<li>Ministry of Health and Welfare — “장벽 없는 무인정보단말기 의무화 전면 시행” press release (28 Jan 2026): barrier-free kiosk rules, exceptions, ₩30 million fine</li>
+<li>Korea Consumer Agency — kiosk usage survey (24 Nov 2022): 12 of 20 kiosks showed no usage instructions; 14 of 20 had text smaller than the standard</li>
+<li>BGF Retail / CU — self-checkout English, Chinese and Japanese modes at all stores; AI interpreter in 38 languages at ~70 stores; AI translation and currency exchange (MK 5 Feb 2026; Edaily 2 Jul 2026; Seoul Economic Daily 1 Oct 2026; NewsPim 16 Jul 2026)</li>
+<li>GS Retail / GS25 and 7-Eleven — English product signs at ~1,000 stores, currency exchange, 7-Eleven LINE Pay from April 2026 and multilingual voice guidance (Seoul Economic Daily 1 Oct 2026; MK 22 Nov 2026)</li>
+<li>Hyundai Card — Apple Pay merchant guide: convenience stores, café brands and kiosk availability (Dec 2026)</li>
+<li>WOWPASS — official FAQ and service guide: payment at unmanned kiosks by IC chip, top-up rules</li>
+<li>2026 kiosk ordering and foreign-card guides: dukplace (15 Nov 2026), Korea Hello (6 Dec 2026), Korea Arrival (23 Nov 2026), Kiwilemak Seoul (19 Dec 2026), Seoul Fork (5 Dec 2026), Tripnook (22 Dec 2026), Anna in Seoul (4 &amp; 17 Dec 2026), Korea Flag Post (8 Dec 2026)</li>
+<li>Act on the Promotion of Saving and Recycling of Resources, Article 10 — disposable plastic cups not allowed for dine-in (enforced since 1 April 2022)</li>
+<li>Related guides: <a href="https://en.alssol79.com/2026/12/naver-map-english-guide-korea-2026.html">Naver Map in English</a> · <a href="https://en.alssol79.com/2026/12/seoul-transport-cards-tmoney-climate-card-wowpass-2026.html">T-money vs Climate Card vs WOWPASS</a> · <a href="https://en.alssol79.com/2026/12/olive-young-convenience-store-tax-refund-2026.html">Olive Young &amp; convenience store tax refund</a> · <a href="https://en.alssol79.com/2026/12/ktx-tickets-without-korean-phone-card-2026.html">KTX tickets without a Korean phone</a> · <a href="https://en.alssol79.com/2026/12/incheon-airport-late-night-to-seoul-2026.html">Incheon Airport late at night to Seoul</a></li>
+</ul>
+
+<p><em>Kiosk screens, card rules and brand policies were checked on 30 December 2026. Machines and franchises differ — when in doubt, look for the button on the screen or ask at the counter. This guide is not affiliated with any of the chains, card networks or payment operators named above.</em></p>
