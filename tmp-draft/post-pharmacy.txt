@@ -59,13 +59,13 @@
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Where</th><th>What you can get</th><th>When it's open</th><th>Help on hand</th></tr></thead>
+<thead><tr><th>Where</th><th>What you can get</th><th>Hours · who helps</th></tr></thead>
 <tbody>
-<tr><td><strong>Pharmacy</strong><br><span lang="ko">약국</span></td><td>All general OTC medicine — painkillers, cold and cough, digestion, diarrhea, allergy, motion sickness, period pain, ointments, eye drops</td><td>Mostly 09:00–19:00 or 21:00; many closed Sunday</td><td><strong>Pharmacist</strong> who picks and explains the medicine</td></tr>
-<tr><td><strong>24-hour convenience store</strong><br>CU · GS25 · 7-Eleven · emart24</td><td>Only the <strong>13 household medicines</strong> — about 11 in stock: Tylenol 500 mg, children's syrups, Pancol-A, Panpirin-T, 4 digestive tablets, 2 patches</td><td>24/7 (registered stores)</td><td>No pharmacist — counter staff only</td></tr>
-<tr><td><strong>Public late-night pharmacy</strong><br><span lang="ko">공공심야약국</span></td><td>Same as a pharmacy, after hours</td><td><strong>22:00–01:00</strong> in Seoul (39 pharmacies); other cities vary</td><td>Pharmacist on duty</td></tr>
-<tr><td><strong>Clinic or hospital → pharmacy</strong></td><td>Prescription medicine: antibiotics, sleeping pills, strong painkillers, some stomach and allergy drugs</td><td>Weekday office hours; big hospitals run 24-hour emergency rooms</td><td>Doctor + pharmacist</td></tr>
-<tr><td><strong>Emergency room</strong><br><span lang="ko">응급실</span></td><td>Anything urgent, any hour</td><td>24/7</td><td>Doctors; call <strong>119</strong></td></tr>
+<tr><td><strong>Pharmacy</strong><br><span lang="ko">약국</span></td><td>All general OTC medicine — painkillers, cold and cough, digestion, diarrhea, allergy, motion sickness, period pain, ointments, eye drops</td><td>Mostly 09:00–19:00 or 21:00; many closed Sunday · <strong>a pharmacist</strong> picks and explains the medicine</td></tr>
+<tr><td><strong>24-hour convenience store</strong><br>CU · GS25 · 7-Eleven · emart24</td><td>Only the <strong>13 household medicines</strong> — about 11 in stock: Tylenol 500 mg, children's syrups, Pancol-A, Panpirin-T, 4 digestive tablets, 2 patches</td><td>24/7 at registered stores · <strong>no pharmacist</strong>, counter staff only</td></tr>
+<tr><td><strong>Public late-night pharmacy</strong><br><span lang="ko">공공심야약국</span></td><td>Same as a pharmacy, after hours</td><td><strong>22:00–01:00</strong> in Seoul (39 pharmacies); other cities vary · pharmacist on duty</td></tr>
+<tr><td><strong>Clinic or hospital → pharmacy</strong></td><td>Prescription medicine: antibiotics, sleeping pills, strong painkillers, some stomach and allergy drugs</td><td>Weekday office hours; big hospitals run 24-hour emergency rooms · doctor + pharmacist</td></tr>
+<tr><td><strong>Emergency room</strong><br><span lang="ko">응급실</span></td><td>Anything urgent, any hour</td><td>24/7 · doctors; call <strong>119</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -102,18 +102,18 @@
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Type</th><th>Product</th><th>What it's for</th><th>Pack</th><th>Typical price</th></tr></thead>
+<thead><tr><th>Medicine</th><th>What it's for</th><th>Pack · typical price</th></tr></thead>
 <tbody>
-<tr><td>Fever &amp; pain</td><td><strong lang="ko">타이레놀정 500mg</strong><br>Tylenol 500 mg (acetaminophen)</td><td>Headache, fever, toothache, body aches</td><td>8 tablets</td><td>₩3,000–3,900</td></tr>
-<tr><td>Fever &amp; pain</td><td><strong lang="ko">타이레놀정 160mg</strong><br>Tylenol 160 mg</td><td>Lower-dose acetaminophen</td><td>8 tablets</td><td><strong>Not made since 2022</strong></td></tr>
-<tr><td>Fever &amp; pain</td><td><strong lang="ko">어린이용 타이레놀정 80mg</strong><br>Children's Tylenol 80 mg</td><td>Chewable fever medicine for children</td><td>10 tablets</td><td><strong>Not made since 2022</strong></td></tr>
-<tr><td>Fever &amp; pain</td><td><strong lang="ko">어린이 타이레놀 현탁액</strong><br>Children's Tylenol suspension</td><td>Liquid acetaminophen for children</td><td>100 ml</td><td>₩6,000–7,500</td></tr>
-<tr><td>Fever &amp; pain</td><td><strong lang="ko">어린이 부루펜 시럽</strong><br>Children's Brufen syrup (ibuprofen)</td><td>Liquid ibuprofen for children</td><td>80 ml</td><td>₩6,500–8,000</td></tr>
-<tr><td>Cold</td><td><strong lang="ko">판콜에이 내복액</strong><br>Pancol-A liquid</td><td>Cold remedy drink — runny nose, cough, aches, fever</td><td>30 ml × 3 bottles</td><td>₩2,600–3,300</td></tr>
-<tr><td>Cold</td><td><strong lang="ko">판피린티정</strong><br>Panpirin-T tablets</td><td>Cold tablets for the first day of a cold</td><td>3 tablets</td><td>₩1,800–2,200</td></tr>
-<tr><td>Digestion</td><td><strong lang="ko">베아제정</strong> · <strong lang="ko">닥터베아제정</strong><br>Bearse · Dr. Bearse</td><td>Digestive enzymes for indigestion after a big meal</td><td>3 tablets</td><td>₩1,800–2,400</td></tr>
-<tr><td>Digestion</td><td><strong lang="ko">훼스탈골드정</strong> · <strong lang="ko">훼스탈플러스정</strong><br>Festal Gold · Festal Plus</td><td>Digestive enzymes with gas relief</td><td>6 tablets</td><td>₩2,300–3,300</td></tr>
-<tr><td>Patches</td><td><strong lang="ko">제일쿨파프</strong> · <strong lang="ko">신신파스아렉스</strong><br>Jeil Cool Pap · Shinshin Pas Arex</td><td>Medicated patches for stiff shoulders and muscle ache</td><td>4 patches</td><td>₩3,000–3,500</td></tr>
+<tr><td><small><strong>Fever &amp; pain</strong></small><br><strong lang="ko">타이레놀정 500mg</strong><br>Tylenol 500 mg (acetaminophen)</td><td>Headache, fever, toothache, body aches</td><td>8 tablets<br>₩3,000–3,900</td></tr>
+<tr><td><small><strong>Fever &amp; pain</strong></small><br><strong lang="ko">타이레놀정 160mg</strong><br>Tylenol 160 mg</td><td>Lower-dose acetaminophen</td><td>8 tablets<br><strong>Not made since 2022</strong></td></tr>
+<tr><td><small><strong>Fever &amp; pain</strong></small><br><strong lang="ko">어린이용 타이레놀정 80mg</strong><br>Children&rsquo;s Tylenol 80 mg</td><td>Chewable fever medicine for children</td><td>10 tablets<br><strong>Not made since 2022</strong></td></tr>
+<tr><td><small><strong>Fever &amp; pain</strong></small><br><strong lang="ko">어린이 타이레놀 현탁액</strong><br>Children&rsquo;s Tylenol suspension</td><td>Liquid acetaminophen for children</td><td>100 ml<br>₩6,000–7,500</td></tr>
+<tr><td><small><strong>Fever &amp; pain</strong></small><br><strong lang="ko">어린이 부루펜 시럽</strong><br>Children&rsquo;s Brufen syrup (ibuprofen)</td><td>Liquid ibuprofen for children</td><td>80 ml<br>₩6,500–8,000</td></tr>
+<tr><td><small><strong>Cold</strong></small><br><strong lang="ko">판콜에이 내복액</strong><br>Pancol-A liquid</td><td>Cold remedy drink — runny nose, cough, aches, fever</td><td>30 ml × 3 bottles<br>₩2,600–3,300</td></tr>
+<tr><td><small><strong>Cold</strong></small><br><strong lang="ko">판피린티정</strong><br>Panpirin-T tablets</td><td>Cold tablets for the first day of a cold</td><td>3 tablets<br>₩1,800–2,200</td></tr>
+<tr><td><small><strong>Digestion</strong></small><br><strong lang="ko">베아제정 · 닥터베아제정</strong><br>Bearse · Dr. Bearse</td><td>Digestive enzymes for indigestion after a big meal</td><td>3 tablets<br>₩1,800–2,400</td></tr>
+<tr><td><small><strong>Digestion</strong></small><br><strong lang="ko">훼스탈골드정 · 훼스탈플러스정</strong><br>Festal Gold · Festal Plus</td><td>Digestive enzymes with gas relief</td><td>6 tablets<br>₩2,300–3,300</td></tr>
+<tr><td><small><strong>Patches</strong></small><br><strong lang="ko">제일쿨파프 · 신신파스아렉스</strong><br>Jeil Cool Pap · Shinshin Pas Arex</td><td>Medicated patches for stiff shoulders and muscle ache</td><td>4 patches<br>₩3,000–3,500</td></tr>
 </tbody>
 </table>
 </div>
