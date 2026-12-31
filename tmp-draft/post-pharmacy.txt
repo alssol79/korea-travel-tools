@@ -102,7 +102,7 @@
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Category</th><th>Product</th><th>What it's for</th><th>Pack</th><th>Typical price</th></tr></thead>
+<thead><tr><th>Type</th><th>Product</th><th>What it's for</th><th>Pack</th><th>Typical price</th></tr></thead>
 <tbody>
 <tr><td>Fever &amp; pain</td><td><strong lang="ko">타이레놀정 500mg</strong><br>Tylenol 500 mg (acetaminophen)</td><td>Headache, fever, toothache, body aches</td><td>8 tablets</td><td>₩3,000–3,900</td></tr>
 <tr><td>Fever &amp; pain</td><td><strong lang="ko">타이레놀정 160mg</strong><br>Tylenol 160 mg</td><td>Lower-dose acetaminophen</td><td>8 tablets</td><td><strong>Not made since 2022</strong></td></tr>
