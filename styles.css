@@ -223,8 +223,8 @@ button {
   }
 }
 
-/* 9-item nav (7 tools + guide + About): wrap to a second row on narrow desktops & tablets */
-@media (max-width: 1120px) and (min-width: 761px) {
+/* 8 tools + guide CTA + About: wrap to a second row on narrow desktops & tablets */
+@media (max-width: 1200px) and (min-width: 761px) {
   html {
     scroll-padding-top: 128px;
   }
