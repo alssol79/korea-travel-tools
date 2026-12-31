@@ -660,7 +660,7 @@ body.big-open .big-overlay {
 .sym-chip small { font-size: 0.68rem; font-weight: 600; color: var(--muted); }
 .sym-chip.is-active { border-color: var(--accent); background: var(--accent-soft); }
 .sym-chip.is-active strong { color: var(--accent-ink); }
-@media (max-width: 400px) { .sym-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 340px) { .sym-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* big overlay multi-line card */
 .big-ko { white-space: pre-line; }
