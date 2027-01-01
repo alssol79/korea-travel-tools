@@ -306,7 +306,7 @@
     $('lastList').innerHTML = html;
     $('lastTitle').textContent = 'Last trains from ' + o.name + ' (' + o.ko + ')';
     $('lastLate').textContent = o.lateNote;
-    $('lastMeta').textContent = o.name + ' · ' + o.stationEn + ' · ' + (state.day === 'weekday' ? 'Mon–Fri timetable' : 'Sat / Sun / holiday timetable') + ' highlighted';
+    $('lastMeta').textContent = (state.day === 'weekday' ? 'Weekday (Mon–Fri)' : 'Sat · Sun · holiday') + ' column highlighted';
   }
 
   function renderDestination() {
