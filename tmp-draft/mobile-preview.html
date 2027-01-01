@@ -11,6 +11,19 @@
 </head>
 <body>
   <p>390px mobile preview — subway-last-train.html</p>
-  <iframe class="frame" src="https://tools.alssol79.com/subway-last-train.html?v=20270101b" title="subway last train mobile"></iframe>
+  <iframe class="frame" id="f" title="subway last train mobile"></iframe>
+  <script>
+    var f = document.getElementById('f');
+    f.onload = function () {
+      var h = location.hash.slice(1);
+      if (!h) return;
+      try {
+        var d = f.contentDocument;
+        var el = d.getElementById(h) || d.querySelector('.' + h);
+        if (el) el.scrollIntoView({ block: 'start' });
+      } catch (e) {}
+    };
+    f.src = 'https://tools.alssol79.com/subway-last-train.html?v=20270101d';
+  </script>
 </body>
 </html>
