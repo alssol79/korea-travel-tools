@@ -289,8 +289,12 @@
       var r = o.rows[i];
       var cls = LINE_CLASS[r.line] || r.cls || '';
       html += '<div class="last-row">';
-      html += '<div class="last-head"><span class="line-badge ' + cls + '">' + esc(r.line) + '</span><strong>' + esc(r.dir.split(' — ')[0]) + '</strong></div>';
-      html += '<div class="last-dir">' + esc(r.dir.indexOf(' — ') !== -1 ? r.dir.split(' — ')[1] : r.dir) + '</div>';
+      if (r.dir.indexOf(' — ') !== -1) {
+        html += '<div class="last-head"><span class="line-badge ' + cls + '">' + esc(r.line) + '</span><strong>' + esc(r.dir.split(' — ')[0]) + '</strong></div>';
+        html += '<div class="last-dir">' + esc(r.dir.split(' — ')[1]) + '</div>';
+      } else {
+        html += '<div class="last-head"><span class="line-badge ' + cls + '">' + esc(r.line) + '</span><strong>' + esc(r.dir) + '</strong></div>';
+      }
       html += '<div class="last-times">';
       html += '<div class="lt wd' + (state.day === 'weekday' ? ' is-picked' : '') + '"><span>Mon–Fri</span><strong>' + r.wd + '</strong></div>';
       html += '<div class="lt we' + (state.day !== 'weekday' ? ' is-picked' : '') + '"><span>Sat · Sun · holiday</span><strong>' + r.we + '</strong></div>';
@@ -372,11 +376,11 @@
     var kmLow = Math.max(1.6, Math.round(e.lowKm)).toFixed(0);
     var kmHigh = Math.max(2, Math.round(e.highKm)).toFixed(0);
     var html = '<span class="taxi-label">Standard taxi meter · ' + esc(band.short) + '</span>';
-    html += '<p class="taxi-fare">' + won(e.low) + '–' + won(e.high) + '</p>';
+    html += '<p class="taxi-fare">' + won(e.low) + '–' + Number(e.high).toLocaleString('en-US') + '</p>';
     html += '<p class="taxi-sub">' + esc(o.name) + ' → ' + esc(d.name) + ' · about ' + kmLow + '–' + kmHigh + ' km by road (straight line × 1.1–1.5)</p>';
     html += '<ul class="taxi-facts">';
-    html += '<li>Meter: ' + esc(band.label) + ' — base ' + won(band.base) + ' for the first 1.6 km, then ' + won(band.per) + ' per 131 m (or per 30 sec in traffic).</li>';
-    html += '<li>Same ride on the daytime meter: about ' + won(e.dayLow) + '–' + won(e.dayHigh) + '.</li>';
+    html += '<li>Meter (' + esc(band.label) + '): base ' + won(band.base) + ' for the first 1.6 km, then ' + won(band.per) + ' per 131 m (or per 30 sec in traffic).</li>';
+    html += '<li>Same ride on the daytime meter: about ' + won(e.dayLow) + '–' + Number(e.dayHigh).toLocaleString('en-US') + '.</li>';
     html += '<li>Estimate only: route, traffic and tolls (bridges, tunnels) are extra. The meter rounds to ₩10; app quotes (Kakao T, Uber) are final.</li>';
     html += '<li>Phone/booking fee: about ₩1,000 by day, ₩2,000 at night. Never a surcharge outside the meter — the night surcharge is already inside the meter.</li>';
     html += '</ul>';
