@@ -13,16 +13,8 @@
   <p>390px mobile preview — Korea Insider Tips post</p>
   <iframe class="frame" id="f" title="blog post mobile"></iframe>
   <script>
-    var f = document.getElementById('f');
-    f.onload = function () {
-      var h = location.hash.slice(1);
-      if (!h) return;
-      try {
-        var el = f.contentDocument.getElementById(h);
-        if (el) el.scrollIntoView({ block: 'start' });
-      } catch (e) {}
-    };
-    f.src = 'https://en.alssol79.com/2027/01/seoul-subway-last-train-night-bus-2027.html?p=1';
+    var h = location.hash.slice(1);
+    document.getElementById('f').src = 'https://en.alssol79.com/2027/01/seoul-subway-last-train-night-bus-2027.html' + (h ? '#' + h : '');
   </script>
 </body>
 </html>
