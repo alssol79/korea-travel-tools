@@ -203,61 +203,61 @@
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Korean · romanization</th><th>English</th><th>What it means on the panel</th></tr></thead>
+<thead><tr><th>Korean · romanization</th><th>English · what it means on the panel</th></tr></thead>
 <tbody>
-<tr><td><strong>표준세탁</strong> · pyojun setak</td><td>Standard wash</td><td>Cold water, 1 wash + 3 rinses. The default for everyday clothes.</td></tr>
-<tr><td><strong>쾌속세탁</strong> · kwaesok setak</td><td>Quick wash</td><td>Cold water, 1 wash + 2 rinses. Faster and usually the cheapest.</td></tr>
-<tr><td><strong>표준온수세탁</strong> · pyojun onsuseatak</td><td>Standard warm wash</td><td>Warm water, 1 wash + 3 rinses. For towels, bedding and heavier soil.</td></tr>
-<tr><td><strong>항균세탁</strong> · hanggyun setak</td><td>Antibacterial wash</td><td>Cold water with an antibacterial cycle, 3 rinses.</td></tr>
-<tr><td><strong>프리미엄세탁</strong> · peurimieom setak</td><td>Premium wash</td><td>Warm water, 2 wash cycles + 3 rinses. Most expensive standard-style course.</td></tr>
-<tr><td><strong>이불세탁 · 침구세탁</strong> · ibul / chimguseatak</td><td>Bedding course</td><td>For duvets and blankets. Do not run ordinary clothes on it.</td></tr>
-<tr><td><strong>구스덕다운이불세탁</strong> · guseudeokdaun</td><td>Down duvet</td><td>For down and feather comforters.</td></tr>
-<tr><td><strong>찌든때</strong> · jjideunttae</td><td>Heavy soil</td><td>Soak + wash + 3 rinses for stubborn stains. Costs a little more.</td></tr>
-<tr><td><strong>아웃도어세탁</strong> · a-utdoeo setak</td><td>Outdoor wear</td><td>Lukewarm water, neutral detergent and no softener — for technical jackets.</td></tr>
-<tr><td><strong>아기옷세탁</strong> · agi-ot setak</td><td>Baby clothes</td><td>Warm-water baby cycle at branches that offer it.</td></tr>
-<tr><td><strong>추가헹굼</strong> · chuga henggum</td><td>Extra rinse</td><td>Adds one rinse (and a spin). Around +₩1,000 and +13 min.</td></tr>
-<tr><td><strong>세탁통항균세척 · 통세척</strong> · tongsecheok</td><td>Drum clean</td><td>Cleans the machine drum — not for laundry.</td></tr>
+<tr><td><strong>표준세탁</strong> · pyojun setak</td><td><strong>Standard wash</strong> — Cold water, 1 wash + 3 rinses. The default for everyday clothes.</td></tr>
+<tr><td><strong>쾌속세탁</strong> · kwaesok setak</td><td><strong>Quick wash</strong> — Cold water, 1 wash + 2 rinses. Faster and usually the cheapest.</td></tr>
+<tr><td><strong>표준온수세탁</strong> · pyojun onsuseatak</td><td><strong>Standard warm wash</strong> — Warm water, 1 wash + 3 rinses. For towels, bedding and heavier soil.</td></tr>
+<tr><td><strong>항균세탁</strong> · hanggyun setak</td><td><strong>Antibacterial wash</strong> — Cold water with an antibacterial cycle, 3 rinses.</td></tr>
+<tr><td><strong>프리미엄세탁</strong> · peurimieom setak</td><td><strong>Premium wash</strong> — Warm water, 2 wash cycles + 3 rinses. Most expensive standard-style course.</td></tr>
+<tr><td><strong>이불세탁 · 침구세탁</strong> · ibul / chimguseatak</td><td><strong>Bedding course</strong> — For duvets and blankets. Do not run ordinary clothes on it.</td></tr>
+<tr><td><strong>구스덕다운이불세탁</strong> · guseudeokdaun</td><td><strong>Down duvet</strong> — For down and feather comforters.</td></tr>
+<tr><td><strong>찌든때</strong> · jjideunttae</td><td><strong>Heavy soil</strong> — Soak + wash + 3 rinses for stubborn stains. Costs a little more.</td></tr>
+<tr><td><strong>아웃도어세탁</strong> · a-utdoeo setak</td><td><strong>Outdoor wear</strong> — Lukewarm water, neutral detergent and no softener — for technical jackets.</td></tr>
+<tr><td><strong>아기옷세탁</strong> · agi-ot setak</td><td><strong>Baby clothes</strong> — Warm-water baby cycle at branches that offer it.</td></tr>
+<tr><td><strong>추가헹굼</strong> · chuga henggum</td><td><strong>Extra rinse</strong> — Adds one rinse (and a spin). Around +₩1,000 and +13 min.</td></tr>
+<tr><td><strong>세탁통항균세척 · 통세척</strong> · tongsecheok</td><td><strong>Drum clean</strong> — Cleans the machine drum — not for laundry.</td></tr>
 </tbody>
 </table>
 </div>
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Korean · romanization</th><th>English</th><th>Where you see it</th></tr></thead>
+<thead><tr><th>Korean · romanization</th><th>English · where you see it</th></tr></thead>
 <tbody>
-<tr><td><strong>건조기 · 건조</strong> · geonjogi / geonjo</td><td>Dryer · Dry</td><td>Room sign, door label and the kiosk's first menu.</td></tr>
-<tr><td><strong>고온</strong> · go-on</td><td>High heat</td><td>Dryer: towels, sheets, bedding, denim, thick cotton (about 75°C at one shop's guide).</td></tr>
-<tr><td><strong>중온</strong> · jung-on</td><td>Medium heat</td><td>Dryer: T-shirts, shirts, everyday cotton, mixed loads (about 65°C).</td></tr>
-<tr><td><strong>저온</strong> · jeo-on</td><td>Low heat</td><td>Dryer: polyester, nylon, stretch fabrics, printed tees (about 55°C).</td></tr>
-<tr><td><strong>섬세</strong> · semse</td><td>Delicate</td><td>Dryer: heat-sensitive items whose care label allows tumble drying (about 45°C).</td></tr>
-<tr><td><strong>소량 건조 · 기본 건조</strong></td><td>Small-load dry · basic dry</td><td>Dryer kiosk options: 24 min and 30 min at one Seoul shop.</td></tr>
-<tr><td><strong>반건조</strong> · bangeonjo</td><td>Half dry</td><td>Dryer option used after a “water dry clean” wash — clothes come out slightly damp.</td></tr>
-<tr><td><strong>시간 추가</strong> · sigan chuga</td><td>Add time</td><td>Dryer panel: pay before the cycle ends, usually ₩500 for 3–5 min.</td></tr>
-<tr><td><strong>온도재설정</strong> · ondo jaeseoljeong</td><td>Re-set temperature</td><td>Dryer screen during the cycle: change heat without stopping it.</td></tr>
-<tr><td><strong>잔여시간 · 남은 시간</strong></td><td>Time remaining</td><td>Machine display. Set a phone alarm to match.</td></tr>
-<tr><td><strong>시작 · 취소 · 정지</strong></td><td>Start · Cancel · Stop</td><td>The yellow 시작 button is the one you press after paying at a kiosk.</td></tr>
-<tr><td><strong>사용 중 · 완료 · 문열림</strong></td><td>In use · Finished · Door open</td><td>Machine status. 적정선 is the fill line on the drum.</td></tr>
-<tr><td><strong>세제 자동투입</strong></td><td>Detergent dosed automatically</td><td>Sticker on the washer — means add nothing.</td></tr>
+<tr><td><strong>건조기 · 건조</strong> · geonjogi / geonjo</td><td><strong>Dryer · Dry</strong> — Room sign, door label and the kiosk's first menu.</td></tr>
+<tr><td><strong>고온</strong> · go-on</td><td><strong>High heat</strong> — Dryer: towels, sheets, bedding, denim, thick cotton (about 75°C at one shop's guide).</td></tr>
+<tr><td><strong>중온</strong> · jung-on</td><td><strong>Medium heat</strong> — Dryer: T-shirts, shirts, everyday cotton, mixed loads (about 65°C).</td></tr>
+<tr><td><strong>저온</strong> · jeo-on</td><td><strong>Low heat</strong> — Dryer: polyester, nylon, stretch fabrics, printed tees (about 55°C).</td></tr>
+<tr><td><strong>섬세</strong> · semse</td><td><strong>Delicate</strong> — Dryer: heat-sensitive items whose care label allows tumble drying (about 45°C).</td></tr>
+<tr><td><strong>소량 건조 · 기본 건조</strong></td><td><strong>Small-load dry · basic dry</strong> — Dryer kiosk options: 24 min and 30 min at one Seoul shop.</td></tr>
+<tr><td><strong>반건조</strong> · bangeonjo</td><td><strong>Half dry</strong> — Dryer option used after a “water dry clean” wash — clothes come out slightly damp.</td></tr>
+<tr><td><strong>시간 추가</strong> · sigan chuga</td><td><strong>Add time</strong> — Dryer panel: pay before the cycle ends, usually ₩500 for 3–5 min.</td></tr>
+<tr><td><strong>온도재설정</strong> · ondo jaeseoljeong</td><td><strong>Re-set temperature</strong> — Dryer screen during the cycle: change heat without stopping it.</td></tr>
+<tr><td><strong>잔여시간 · 남은 시간</strong></td><td><strong>Time remaining</strong> — Machine display. Set a phone alarm to match.</td></tr>
+<tr><td><strong>시작 · 취소 · 정지</strong></td><td><strong>Start · Cancel · Stop</strong> — The yellow 시작 button is the one you press after paying at a kiosk.</td></tr>
+<tr><td><strong>사용 중 · 완료 · 문열림</strong></td><td><strong>In use · Finished · Door open</strong> — Machine status. 적정선 is the fill line on the drum.</td></tr>
+<tr><td><strong>세제 자동투입</strong></td><td><strong>Detergent dosed automatically</strong> — Sticker on the washer — means add nothing.</td></tr>
 </tbody>
 </table>
 </div>
 
 <div class="kin-table-wrap">
 <table class="kin-table">
-<thead><tr><th>Korean · romanization</th><th>English</th><th>What to tap or do</th></tr></thead>
+<thead><tr><th>Korean · romanization</th><th>English · what to tap or do</th></tr></thead>
 <tbody>
-<tr><td><strong>비회원 주문 · 비회원</strong> · bihoewon jumun</td><td>Non-member order</td><td>Tap this as a visitor. No membership, app or account needed.</td></tr>
-<tr><td><strong>회원 주문 · 회원가입</strong> · hoewon</td><td>Member order · Sign up</td><td>Skip it. Memberships often ask for a Korean mobile number.</td></tr>
-<tr><td><strong>세탁 · 건조</strong></td><td>Wash · Dry</td><td>First choice at the kiosk.</td></tr>
-<tr><td><strong>기기 번호</strong> · gigi beonho</td><td>Machine number</td><td>The big number on the door: 102, 203 and so on.</td></tr>
-<tr><td><strong>결제하기</strong> · gyeoljehagi</td><td>Pay</td><td>Confirms the payment screen.</td></tr>
-<tr><td><strong>신용카드 · 체크카드</strong></td><td>Credit card · debit card</td><td>Insert or tap your card at the kiosk reader.</td></tr>
-<tr><td><strong>현금 · 지폐 · 동전</strong></td><td>Cash · banknote · coin</td><td>₩500 coins at the machine; some kiosks take ₩1,000 bills.</td></tr>
-<tr><td><strong>동전교환기</strong> · dongjeon gyohwangi</td><td>Coin changer</td><td>Turns ₩1,000 / ₩5,000 / ₩10,000 notes into ₩500 coins (some ₩1,000 only). No change back.</td></tr>
-<tr><td><strong>선불금 충전 · 포인트 · 잔액</strong></td><td>Prepaid top-up · points · balance</td><td>For members. Leftover balance is not refunded.</td></tr>
-<tr><td><strong>영수증</strong> · yeongsujeung</td><td>Receipt</td><td>Print it if you need proof for a card dispute.</td></tr>
-<tr><td><strong>승인 · 거절</strong></td><td>Approved · Declined</td><td>If declined, try another card — do not pay twice.</td></tr>
-<tr><td><strong>3분 안에 시작</strong></td><td>Start within 3 minutes</td><td>Kiosk reminder: press 시작 on the machine before the countdown ends.</td></tr>
+<tr><td><strong>비회원 주문 · 비회원</strong> · bihoewon jumun</td><td><strong>Non-member order</strong> — Tap this as a visitor. No membership, app or account needed.</td></tr>
+<tr><td><strong>회원 주문 · 회원가입</strong> · hoewon</td><td><strong>Member order · Sign up</strong> — Skip it. Memberships often ask for a Korean mobile number.</td></tr>
+<tr><td><strong>세탁 · 건조</strong></td><td><strong>Wash · Dry</strong> — First choice at the kiosk.</td></tr>
+<tr><td><strong>기기 번호</strong> · gigi beonho</td><td><strong>Machine number</strong> — The big number on the door: 102, 203 and so on.</td></tr>
+<tr><td><strong>결제하기</strong> · gyeoljehagi</td><td><strong>Pay</strong> — Confirms the payment screen.</td></tr>
+<tr><td><strong>신용카드 · 체크카드</strong></td><td><strong>Credit card · debit card</strong> — Insert or tap your card at the kiosk reader.</td></tr>
+<tr><td><strong>현금 · 지폐 · 동전</strong></td><td><strong>Cash · banknote · coin</strong> — ₩500 coins at the machine; some kiosks take ₩1,000 bills.</td></tr>
+<tr><td><strong>동전교환기</strong> · dongjeon gyohwangi</td><td><strong>Coin changer</strong> — Turns ₩1,000 / ₩5,000 / ₩10,000 notes into ₩500 coins (some ₩1,000 only). No change back.</td></tr>
+<tr><td><strong>선불금 충전 · 포인트 · 잔액</strong></td><td><strong>Prepaid top-up · points · balance</strong> — For members. Leftover balance is not refunded.</td></tr>
+<tr><td><strong>영수증</strong> · yeongsujeung</td><td><strong>Receipt</strong> — Print it if you need proof for a card dispute.</td></tr>
+<tr><td><strong>승인 · 거절</strong></td><td><strong>Approved · Declined</strong> — If declined, try another card — do not pay twice.</td></tr>
+<tr><td><strong>3분 안에 시작</strong></td><td><strong>Start within 3 minutes</strong> — Kiosk reminder: press 시작 on the machine before the countdown ends.</td></tr>
 </tbody>
 </table>
 </div>
