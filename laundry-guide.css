@@ -679,3 +679,14 @@ body.big-open .big-overlay {
     flex: 1 1 auto;
   }
 }
+
+/* mobile: stack the estimate breakdown so labels and prices each get a full line */
+@media (max-width: 480px) {
+  .est-breakdown li {
+    flex-direction: column;
+    gap: 1px;
+  }
+  .est-breakdown li span:last-child {
+    text-align: left;
+  }
+}
