@@ -151,6 +151,7 @@
 
     $('estTotal').textContent = rangeLong([e.totalLow, e.totalHigh]);
     $('estSub').textContent = e.title + ' · ' + e.sub;
+    if ($('estChips')) $('estChips').textContent = e.title;
 
     var pills = '';
     for (var i = 0; i < e.chips.length; i++) pills += '<span class="pill soft">' + e.chips[i] + '</span>';

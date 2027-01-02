@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>preview</title>
+<style>html,body{margin:0;padding:0;background:#888}#bar{position:fixed;top:0;left:0;right:0;height:28px;background:#222;color:#fff;font:12px/28px sans-serif;padding:0 8px;z-index:9}#wrap{padding-top:28px}iframe{border:0;display:block;background:#fff}</style></head>
+<body><div id="bar">preview</div><div id="wrap"><iframe id="f"></iframe></div>
+<script>
+var q=new URLSearchParams(location.search);var w=+(q.get('w')||390);var u=q.get('u')||'laundry-guide.html';var h=+(q.get('h')||4000);
+var f=document.getElementById('f');f.style.width=w+'px';f.style.height=(q.get('vh')||'844')+'px';f.src=u+(q.get('hash')?q.get('hash'):'');
+document.getElementById('bar').textContent=w+'px · '+u;
+</script></body></html>
